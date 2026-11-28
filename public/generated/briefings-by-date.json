@@ -55950,5 +55950,98 @@
         "isTopSignal": true
       }
     ]
+  },
+  "2026-11-28": {
+    "date": "2026-11-28",
+    "briefings": [
+      {
+        "id": "rss-2026-11-28",
+        "date": "2026-11-28",
+        "sourceType": "rss",
+        "title": "Daily Briefing: 2026-11-28",
+        "filePath": "2026-11-28.md",
+        "summaryTopline": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "insightIds": [
+          "rss-2026-11-28-01-code-driven-ai-illustrations-are-more-useful-than-images-from-dedicated-image-models",
+          "rss-2026-11-28-02-datasette-charts-04a0",
+          "rss-2026-11-28-03-builder-theme-thariq-on-models-should-be-scored-more-like-an-rpg-stat-sheet-than-a-leaderboar",
+          "rss-2026-11-28-04-builder-theme-ryo-lu-on-the-race-is-not-inevitable-last-year-was-fun-the-models-werent-that"
+        ]
+      }
+    ],
+    "insights": [
+      {
+        "id": "rss-2026-11-28-01-code-driven-ai-illustrations-are-more-useful-than-images-from-dedicated-image-models",
+        "briefingId": "rss-2026-11-28",
+        "date": "2026-11-28",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "publishedDate": "2026-11-28",
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "summary": "前沿LLM（如Gemini 4 Neon）在视觉推理与设计能力上大幅提升，可直接输出由代码定义的SVG/3D图形，使图像可像代码一样被精确迭代编辑，而非依赖文本输入的黑盒图像模型。",
+        "take": "将视觉输出收敛为代码（SVG/3D脚本）可让Agent对图形进行可编程的增量修改与版本化，绕开传统图像模型的随机性与不可控迭代。构建可视化工作流时，应优先让LLM生成结构化代码而非位图，以获得确定性编辑与工具链集成能力。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-11-28-02-datasette-charts-04a0",
+        "briefingId": "rss-2026-11-28",
+        "date": "2026-11-28",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+        "publishedDate": "2026-11-27",
+        "title": "datasette-charts 0.4a0",
+        "summary": "Simon Willison 发布 datasette-charts 0.4a0，针对由 Claude Opus 5.5 实际构建实验性图表插件时暴露的扩展钩子设计摩擦点进行修正，提升了第三方图表插件开发的人体工学，并配套上线 charts.datasette.io 教程站点与 Datasette Lite 交互演示库。",
+        "take": "用 AI 代理预先跑通一次自身扩展 API 的端到端实现，是低成本暴露插件接口设计缺陷的有效手段。核心信号：先让代理充当首个外部开发者，再把发现的摩擦点回灌到 API 设计中。",
+        "topics": [
+          "Agents",
+          "Learning Resource"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-11-28-03-builder-theme-thariq-on-models-should-be-scored-more-like-an-rpg-stat-sheet-than-a-leaderboar",
+        "briefingId": "rss-2026-11-28",
+        "date": "2026-11-28",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Thariq",
+        "sourceUrl": "https://x.com/trq212/status/2126386932989210714",
+        "title": "Builder Theme: Thariq on Models should be scored more like an RPG stat sheet than a leaderboar...",
+        "summary": "Thariq提出，模型评估应从单一排行榜分数转向类似RPG属性表的多维评分，以反映不同能力维度而非单一排名。",
+        "take": "单维基准无法预测模型在具体任务上的表现，开发者应按任务类型建立多维能力画像再做模型选型。工程上需构建按场景拆分的细粒度评测集，替代对通用排行榜的依赖。",
+        "topics": [
+          "Evals"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-11-28-04-builder-theme-ryo-lu-on-the-race-is-not-inevitable-last-year-was-fun-the-models-werent-that",
+        "briefingId": "rss-2026-11-28",
+        "date": "2026-11-28",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Ryo Lu",
+        "sourceUrl": "https://x.com/ryolu_/status/2126382660780167304",
+        "title": "Builder Theme: Ryo Lu on the race is not inevitable last year was fun. the models weren't that...",
+        "summary": "Ryo Lu指出AI开发范式已从开发者逐处精细把控细节（“我亲自驾驶”）转向仅需描述需求并审阅成品，核心驱动力是递归自我改进——智能构建更强智能，直至人类无法理解其运作，各大实验室正竞相抵达这一“无人驾驶”终点。",
+        "take": "工程重心正从手动调优每一处实现细节，迁移到对模型自主产出的高阶规格定义与验收（describe-and-review）；递归自我改进意味着开发者需构建可观测性与控制边界，而非追求全权掌控。能力双刃（治病亦能造病毒、找漏洞）要求把安全约束前置到架构层而非事后补丁。",
+        "topics": [
+          "Security"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      }
+    ]
   }
 }
