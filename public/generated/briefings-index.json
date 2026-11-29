@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-11-29",
     "2026-11-28",
     "2026-11-27",
     "2026-11-26",
@@ -292,6 +293,20 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-11-29": {
+      "briefingIds": [
+        "rss-2026-11-29"
+      ],
+      "insightIds": [
+        "rss-2026-11-29-01-builder-theme-how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
+        "rss-2026-11-29-02-builder-theme-amjad-masad-on-i-was-honestly-skeptical-of-the-claude-sabotage-claims-but-the-data",
+        "rss-2026-11-29-03-builder-theme-thariq-on-the-margin-of-error-we-give-ais-is-100x-less-than-that-of-a-human-a"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-11-28": {
       "briefingIds": [
         "rss-2026-11-28"
