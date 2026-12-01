@@ -56120,5 +56120,239 @@
         "isTopSignal": true
       }
     ]
+  },
+  "2026-11-30": {
+    "date": "2026-11-30",
+    "briefings": [
+      {
+        "id": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "title": "Daily Briefing: 2026-11-30",
+        "filePath": "2026-11-30.md",
+        "summaryTopline": "Agents can now investigate and manage Vercel Firewall from the CLI",
+        "insightIds": [
+          "rss-2026-11-30-01-agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+          "rss-2026-11-30-02-vercel-sandbox-adds-session-lifecycle-webhooks",
+          "rss-2026-11-30-03-more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+          "rss-2026-11-30-04-lennys-podcast-coding-is-solvednow-what-do-we-do-simon-willison",
+          "rss-2026-11-30-05-netomi-unlocks-the-agentic-web-for-the-enterprise",
+          "rss-2026-11-30-06-private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+          "rss-2026-11-30-07-state-of-open-source-on-hugging-face-fall-2026",
+          "rss-2026-11-30-08-people-must-remain-in-control-of-the-future",
+          "rss-2026-11-30-09-week-progress",
+          "rss-2026-11-30-10-builder-theme-thariq-on-videos-like-this-but-for-explaining-a-legacy-codebase",
+          "rss-2026-11-30-11-builder-theme-guillermo-rauch-on-fascinating-to-watch-verifiably-high-iq-people-i-know-refuse-to-1-ack"
+        ]
+      }
+    ],
+    "insights": [
+      {
+        "id": "rss-2026-11-30-01-agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+        "briefingId": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+        "publishedDate": "2026-11-30",
+        "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
+        "summary": "Vercel CLI新增防火墙管理能力，使编码代理可通过--json结构化输出检查流量、告警与Bot活动，并以草稿、diff、publish的审批流程配置OWASP核心规则集、Bot防护等托管规则。",
+        "take": "基础设施运维正式进入Agent可操作的工具链，关键在于draft-diff-publish的审批门控模式，让代理具备配置变更能力的同时保留人工发布权限。为编码代理设计CLI时，结构化JSON输出与分阶段变更流程应成为标准范式。",
+        "topics": [
+          "Coding Agents",
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-11-30-02-vercel-sandbox-adds-session-lifecycle-webhooks",
+        "briefingId": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/changelog/vercel-sandbox-adds-session-lifecycle-webhooks",
+        "publishedDate": "2026-11-30",
+        "title": "Vercel Sandbox adds session lifecycle webhooks",
+        "summary": "Vercel Sandbox 新增 sandbox.session.started、expiring、stopped 三类会话生命周期 webhook，其中 expiring 事件在超时前 1 分钟（或自定义 expiryNotificationLeadTime）触发，stopped 事件携带停止原因、会话时长、活跃 CPU 时间与网络传输量。",
+        "take": "后端可基于会话生命周期事件实现事件驱动编排：在 expiring 回调中按需延长 agent 会话或触发状态持久化，在 stopped 回调中依据停止原因（requested/snapshot/timeout/exited/error）执行差异化清理与资源回收。该机制将沙箱会话管理从轮询转变为回调驱动，是构建长时运行 agent 工作流的关键基础设施。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-11-30-03-more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "briefingId": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "The GitHub Blog",
+        "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "publishedDate": "2026-11-30",
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "summary": "GitHub Copilot代码审查通过编排多个独立AI审查代理并行分析代码，聚合各代理发现结果以提升缺陷召回率并降低噪音。",
+        "take": "多代理并行审查架构可替代单模型单次审查，关键在于聚合层对独立代理结果的去重与置信度过滤。这为构建CI流水线中的代理化质量门禁提供了可复用的模式：拆分审查维度给不同代理，再统一裁决。",
+        "topics": [
+          "Agents"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-11-30-04-lennys-podcast-coding-is-solvednow-what-do-we-do-simon-willison",
+        "briefingId": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "publishedDate": "2026-11-29",
+        "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+        "summary": "Simon Willison在Lenny's Podcast中指出，编码智能体的广泛采用在过去一年重塑了软件工程，但工程师的核心价值转向判断可构建性、权衡取舍及保障性能与安全。",
+        "take": "编码任务正被智能体接管，工程师的职责上移至系统设计决策与质量约束。团队需将工程能力重新聚焦于定义构建边界、评估架构权衡，以及对智能体产出进行性能与安全验证。",
+        "topics": [
+          "Agents",
+          "Evals",
+          "Security"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-11-30-05-netomi-unlocks-the-agentic-web-for-the-enterprise",
+        "briefingId": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "OpenAI News",
+        "sourceUrl": "https://openai.com/business/customer-stories/netomi-2026",
+        "publishedDate": "2026-11-30",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "summary": "Netomi推出基于OpenAI前沿模型的Agentic Digital Experience Studio，通过实时感知每位用户的探索路径动态构建品牌数字体验，将企业客户触达从静态流程转为智能体驱动的个性化交互。",
+        "take": "这标志着企业级Agent正从任务自动化转向实时环境塑造，开发者需关注如何将大模型推理能力嵌入用户路径的动态编排中。核心工程挑战在于状态感知与个性化决策的低延迟闭环，而非单纯的内容生成。",
+        "topics": [
+          "Agents"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-11-30-06-private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+        "briefingId": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "The GitHub Blog",
+        "sourceUrl": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+        "publishedDate": "2026-11-30",
+        "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+        "summary": "GitHub数据显示，越来越多的开源仓库启用私密漏洞报告通道，安全研究者正以创纪录规模使用该机制，推动了漏洞响应时间与安全公告元数据的可量化变化。",
+        "take": "私密漏洞报告正从可选功能变为开源安全协作的默认工作流，构建者应将其纳入仓库治理与Agent化漏洞监控管线。安全公告元数据的结构化程度提升，为自动化依赖风险分析与补丁编排提供了可编程信号。",
+        "topics": [
+          "Agents",
+          "Security",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-11-30-07-state-of-open-source-on-hugging-face-fall-2026",
+        "briefingId": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Hugging Face - Blog",
+        "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "publishedDate": "2026-11-30",
+        "title": "State of Open Source on Hugging Face: Fall 2026",
+        "summary": "Hugging Face 发布 2026 年秋季开源生态报告，系统梳理其平台上模型、数据集与工具链的规模增长和结构变化趋势。",
+        "take": "该报告可作为判断开源模型生态分布与采用趋势的基线数据，建议结合具体下载量、模型数量与任务类型指标来校准技术选型和工具链投入。",
+        "topics": [
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-11-30-08-people-must-remain-in-control-of-the-future",
+        "briefingId": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "OpenAI News",
+        "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "publishedDate": "2026-11-30",
+        "title": "People must remain in control of the future",
+        "summary": "OpenAI发布了一份关于共享AI安全标准的提案框架，旨在确保随着AI能力提升，人类始终保有对系统的控制权。",
+        "take": "该提案将安全对齐从模型内部能力问题扩展至跨组织的治理基线，可能为开发者引入新的合规接口与控制面要求。工程团队应关注其是否转化为API层面的可配置安全约束或审计规范。",
+        "topics": [
+          "Security",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-11-30-09-week-progress",
+        "briefingId": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Nov/30/week-progress/",
+        "publishedDate": "2026-11-30",
+        "title": "Week Progress",
+        "summary": "Simon Willison开发了一个可视化工具，将Anthropic订阅配额周期（每周三11点重置）按时间进度百分比展示，以便与Claude Code报告的配额使用百分比直接对比。",
+        "take": "该工具揭示了按时间维度对齐配额消耗与时间进度的监控模式，开发者可借此判断当前使用速率是否会在重置前耗尽额度。这种将周期性资源配额映射为线性时间百分比的做法，可复用于任何有重置周期的API配额管理场景。",
+        "topics": [
+          "Coding Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-11-30-10-builder-theme-thariq-on-videos-like-this-but-for-explaining-a-legacy-codebase",
+        "briefingId": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Thariq",
+        "sourceUrl": "https://x.com/trq212/status/2127117052590891357",
+        "title": "Builder Theme: Thariq on videos like this but for explaining a legacy codebase",
+        "summary": "Thariq 提出将短视频式讲解应用于遗留代码库解释，指向用 AI 生成多模态代码走读视频的工程需求。",
+        "take": "核心信号是代码理解正从静态文档转向可生成的多模态讲解管道。构建者应关注将代码解析、调用链追踪与语音/可视化合成串联的代理工作流，把遗留系统知识转化为可消费的视频资产。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-11-30-11-builder-theme-guillermo-rauch-on-fascinating-to-watch-verifiably-high-iq-people-i-know-refuse-to-1-ack",
+        "briefingId": "rss-2026-11-30",
+        "date": "2026-11-30",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Guillermo Rauch",
+        "sourceUrl": "https://x.com/rauchg/status/2127185069630713936",
+        "title": "Builder Theme: Guillermo Rauch on Fascinating to watch verifiably-high-IQ people I know refuse to ① ack...",
+        "summary": "Vercel CEO Guillermo Rauch指出，传统高智商人才因依赖\"经典计算机式\"逻辑解题能力而拒绝最大化利用代理超级智能，但该能力正被商品化，新的优化指标应是正确分配token资本并成功分发所创造的价值。",
+        "take": "构建者应将token视为资本进行优化分配，而非依赖个人逻辑解题能力；核心竞争力从智力执行转向资源编排与价值分发，这是规模化智能的关键杠杆。",
+        "topics": [
+          "Agents"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      }
+    ]
   }
 }

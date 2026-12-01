@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-11-30",
     "2026-11-29",
     "2026-11-28",
     "2026-11-27",
@@ -293,6 +294,28 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-11-30": {
+      "briefingIds": [
+        "rss-2026-11-30"
+      ],
+      "insightIds": [
+        "rss-2026-11-30-01-agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
+        "rss-2026-11-30-02-vercel-sandbox-adds-session-lifecycle-webhooks",
+        "rss-2026-11-30-03-more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "rss-2026-11-30-04-lennys-podcast-coding-is-solvednow-what-do-we-do-simon-willison",
+        "rss-2026-11-30-05-netomi-unlocks-the-agentic-web-for-the-enterprise",
+        "rss-2026-11-30-06-private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+        "rss-2026-11-30-07-state-of-open-source-on-hugging-face-fall-2026",
+        "rss-2026-11-30-08-people-must-remain-in-control-of-the-future",
+        "rss-2026-11-30-09-week-progress",
+        "rss-2026-11-30-10-builder-theme-thariq-on-videos-like-this-but-for-explaining-a-legacy-codebase",
+        "rss-2026-11-30-11-builder-theme-guillermo-rauch-on-fascinating-to-watch-verifiably-high-iq-people-i-know-refuse-to-1-ack"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-11-29": {
       "briefingIds": [
         "rss-2026-11-29"
