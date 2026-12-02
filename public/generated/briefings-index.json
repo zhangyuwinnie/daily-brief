@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-02",
     "2026-11-30",
     "2026-11-29",
     "2026-11-28",
@@ -294,6 +295,30 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-02": {
+      "briefingIds": [
+        "rss-2026-12-02"
+      ],
+      "insightIds": [
+        "rss-2026-12-02-01-ty-10",
+        "rss-2026-12-02-02-datasette-10a46",
+        "rss-2026-12-02-03-ergo-10-now-available-on-ai-gateway",
+        "rss-2026-12-02-04-introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated-environments",
+        "rss-2026-12-02-05-more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "rss-2026-12-02-06-harness-engineering-through-configuration-what-vakra-taught-cuga",
+        "rss-2026-12-02-07-delete-the-paper-beat-the-authors-introducing-frontiercs-2",
+        "rss-2026-12-02-08-vercel-egress-firewall-is-available-in-private-beta",
+        "rss-2026-12-02-09-openai-and-aws-expand-partnership-at-reinvent",
+        "rss-2026-12-02-10-private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+        "rss-2026-12-02-11-builder-theme-how-gemini-4-put-google-deepmind-back-at-the-frontier-melvin-johnson-amp-omar-sanseviero",
+        "rss-2026-12-02-12-builder-theme-thibault-sottiaux-on-took-a-while-longer-to-propagate-but-all-done-tomorrow-we-reset-ag",
+        "rss-2026-12-02-13-builder-theme-garry-tan-on-gemini-neon-is-a"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-11-30": {
       "briefingIds": [
         "rss-2026-11-30"
