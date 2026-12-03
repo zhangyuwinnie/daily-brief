@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-03",
     "2026-12-02",
     "2026-11-30",
     "2026-11-29",
@@ -295,6 +296,27 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-03": {
+      "briefingIds": [
+        "rss-2026-12-03"
+      ],
+      "insightIds": [
+        "rss-2026-12-03-01-introducing-molmoweb-2-advancing-open-visual-web-agents-with-reinforcement-learning",
+        "rss-2026-12-03-02-vercel-mcp-can-now-run-ai-gateway-models",
+        "rss-2026-12-03-03-momentic-builds-software-tests-that-adapt-as-products-change",
+        "rss-2026-12-03-04-flint-v11-now-available-on-ai-gateway-for-free",
+        "rss-2026-12-03-05-intuit-and-openai-build-nightfalcon-to-secure-complex-workflows",
+        "rss-2026-12-03-06-datasette-10a47",
+        "rss-2026-12-03-07-large-csv-imports-in-datasette-datasette-advent-day-1",
+        "rss-2026-12-03-08-builder-theme-why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kosuri-octant",
+        "rss-2026-12-03-09-builder-theme-thibault-sottiaux-on-dear-eu-you-now-have-dots-dear-plus-users-you-now-have-dots-too-a",
+        "rss-2026-12-03-10-builder-theme-claude-on-claude-is-now-available-on-premises-through-aws-ai-factories-in-appro"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-02": {
       "briefingIds": [
         "rss-2026-12-02"

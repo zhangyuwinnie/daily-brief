@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-03",
+  "briefings": [
+    {
+      "id": "rss-2026-12-03",
+      "date": "2026-12-03",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-03",
+      "filePath": "2026-12-03.md",
+      "summaryTopline": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "insightIds": [
+        "rss-2026-12-03-01-introducing-molmoweb-2-advancing-open-visual-web-agents-with-reinforcement-learning",
+        "rss-2026-12-03-02-vercel-mcp-can-now-run-ai-gateway-models",
+        "rss-2026-12-03-03-momentic-builds-software-tests-that-adapt-as-products-change",
+        "rss-2026-12-03-04-flint-v11-now-available-on-ai-gateway-for-free",
+        "rss-2026-12-03-05-intuit-and-openai-build-nightfalcon-to-secure-complex-workflows",
+        "rss-2026-12-03-06-datasette-10a47",
+        "rss-2026-12-03-07-large-csv-imports-in-datasette-datasette-advent-day-1",
+        "rss-2026-12-03-08-builder-theme-why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kosuri-octant",
+        "rss-2026-12-03-09-builder-theme-thibault-sottiaux-on-dear-eu-you-now-have-dots-dear-plus-users-you-now-have-dots-too-a",
+        "rss-2026-12-03-10-builder-theme-claude-on-claude-is-now-available-on-premises-through-aws-ai-factories-in-appro"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-03-01-introducing-molmoweb-2-advancing-open-visual-web-agents-with-reinforcement-learning",
+      "briefingId": "rss-2026-12-03",
+      "date": "2026-12-03",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hugging Face - Blog",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "publishedDate": "2026-12-02",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "Allen AI发布MolmoWeb 2，通过强化学习训练开源视觉网页智能体，使其仅依赖屏幕截图即可完成网页交互任务。",
+      "take": "视觉网页智能体的能力提升正从监督模仿转向RL驱动的自主探索，降低了对网页DOM标注的依赖。构建者应关注以截图输入为核心的端到端策略训练范式，这将简化跨站点的agent泛化流程。",
+      "topics": [
+        "Agents"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-03-02-vercel-mcp-can-now-run-ai-gateway-models",
+      "briefingId": "rss-2026-12-03",
+      "date": "2026-12-03",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+      "publishedDate": "2026-12-02",
+      "title": "Vercel MCP can now run AI Gateway models",
+      "summary": "Vercel MCP新增四个工具，使Agent可直接调用AI Gateway的文本生成、图像生成、决策分类和结构化提取模型，并支持在同一会话中链式调用。",
+      "take": "MCP正从工具接入协议演变为Agent的模型路由与能力编排层，开发者可通过标准化工具将多模型能力组合成生成-评分-提取的流水线。工程重点应转向工具链的chaining设计与typed extraction的schema约束，而非单一模型调优。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-03-03-momentic-builds-software-tests-that-adapt-as-products-change",
+      "briefingId": "rss-2026-12-03",
+      "date": "2026-12-03",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/business/customer-stories/momentic",
+      "publishedDate": "2026-12-02",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Momentic 使用 GPT-6.2 Sol 和 GPT-6 Luna 驱动智能体自动执行工作流测试、应用缺陷排查与故障诊断，替代人工测试环节。",
+      "take": "测试与调试正从人工编写脚本转向由 LLM 智能体端到端执行，产品迭代时测试用例可自适应变化而无需重写。这标志着 QA 工作流可作为可编排的智能体能力嵌入 CI/CD，工程师职责收缩至构建与设计。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-03-04-flint-v11-now-available-on-ai-gateway-for-free",
+      "briefingId": "rss-2026-12-03",
+      "date": "2026-12-03",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+      "publishedDate": "2026-12-02",
+      "title": "Flint v1.1 now available on AI Gateway for free",
+      "summary": "Recursive 在 Vercel AI Gateway 上免费发布 Flint v1.1 开源权重 MoE 编码智能体模型，总参数 39.8B、每 token 激活 2.5B，支持 262K 共享上下文、常开推理与结构化输出，并相较 v1 显著提升终端任务、MCP 工具调用与跨 harness 泛化能力。",
+      "take": "低激活参数配常开推理，使编码智能体在单卡成本约束下具备可用推理深度；跨 harness 工具调用可靠性的提升，意味着可直接嵌入现有 Agent 框架而无需定制适配层。工程上应重点验证自定义工具 schema 下的调用成功率与 262K 上下文对长代码库检索的实效。",
+      "topics": [
+        "Agents",
+        "Retrieval",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-03-05-intuit-and-openai-build-nightfalcon-to-secure-complex-workflows",
+      "briefingId": "rss-2026-12-03",
+      "date": "2026-12-03",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/business/customer-stories/intuit",
+      "publishedDate": "2026-12-03",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "Intuit与OpenAI联合构建NightFalcon，将Intuit的业务上下文与OpenAI的网络安全能力结合，实现安全调查自动化并引导修复流程。",
+      "take": "该架构表明，将领域专有上下文注入通用模型能力，是构建高价值垂直安全Agent的关键路径。工程团队应关注上下文工程而非单纯模型替换，以自动化复杂工作流的调查与修复环节。",
+      "topics": [
+        "Agents",
+        "Security",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-03-06-datasette-10a47",
+      "briefingId": "rss-2026-12-03",
+      "date": "2026-12-03",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "publishedDate": "2026-12-02",
+      "title": "datasette 1.0a47",
+      "summary": "Datasette 1.0a47 在表页面将入站多对一行与多对多行统一呈现，并支持通过拖拽桌面表格列（含关系列与普通列混合排序）调整顺序，顺序同步至 URL 和 localStorage。",
+      "take": "关系视图从固定尾部布局转为可自由编排的列，降低了在数据探索与 RAG 管道中对关联记录的定位成本。列顺序可持久化且可入 URL，使数据集视图成为可共享、可复现的工程化配置，而非一次性 UI 状态。",
+      "topics": [
+        "RAG"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-03-07-large-csv-imports-in-datasette-datasette-advent-day-1",
+      "briefingId": "rss-2026-12-03",
+      "date": "2026-12-03",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "publishedDate": "2026-12-01",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "summary": "Datasette 1.0a46 新增任意大小 CSV/TSV 导入功能：浏览器端流式解析文件并通过 Datasette insert API 分批上传至数据表。",
+      "take": "将解析与入库存为前后端分离的批处理流水线，绕开了服务端内存与上传大小限制，为处理海量结构化数据的工具提供了可复用的客户端流式导入范式。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-03-08-builder-theme-why-llms-may-get-the-scientific-method-before-they-get-biology-sri-kosuri-octant",
+      "briefingId": "rss-2026-12-03",
+      "date": "2026-12-03",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Latent Space",
+      "sourceUrl": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
+      "title": "Builder Theme: 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "summary": "Octant创始人Sri Kosuri指出，生物学因疾病复杂性具有涌现特性，其难度超出人类理解，LLM可能先掌握科学方法而非生物学本身，药物研发失败源于模型不佳而非人员能力。",
+      "take": "构建生物医学AI时，模型选择能力（taste）是核心瓶颈，需优先投入于评估和选择正确模型而非盲目训练。生物系统的涌现复杂性意味着需采用多层级建模策略，避免假设疾病机制可在单一层级（如细胞）被完全捕获。",
+      "topics": [
+        "Evals"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-03-09-builder-theme-thibault-sottiaux-on-dear-eu-you-now-have-dots-dear-plus-users-you-now-have-dots-too-a",
+      "briefingId": "rss-2026-12-03",
+      "date": "2026-12-03",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thibault Sottiaux",
+      "sourceUrl": "https://x.com/thsottiaux/status/2128180097371021400",
+      "title": "Builder Theme: Thibault Sottiaux on Dear EU, you now have dots. Dear plus users, you now have dots too (a...",
+      "summary": "OpenAI的Thibault Sottiaux宣布面向欧盟用户及Plus订阅用户开放“dots”功能（且已包含在套餐内），并鼓励用户向其提出高难度任务以测试其能力。",
+      "take": "若“dots”为推理/任务型模型能力，此类功能对欧盟开放意味着推理负载的合规部署（数据驻留/区域算力）已打通，Plus用户纳入套餐则直接降低构建者在任务编排中调用该能力的成本与门槛。建议立即用高复杂度、多步骤任务做基准测试，评估其在现有agentic工作流中的实际替代或增强价值，而非依赖官方描述。",
+      "topics": [
+        "Agents",
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-03-10-builder-theme-claude-on-claude-is-now-available-on-premises-through-aws-ai-factories-in-appro",
+      "briefingId": "rss-2026-12-03",
+      "date": "2026-12-03",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Claude",
+      "sourceUrl": "https://x.com/claudeai/status/2128280613883162826",
+      "title": "Builder Theme: Claude on Claude is now available on premises through AWS AI Factories in appro...",
+      "summary": "Anthropic通过AWS AI Factories将Claude引入本地部署，由AWS负责构建和运维基础设施，使企业能在自有数据中心内运行Claude，确保提示词与输出不离开本地环境。",
+      "take": "数据驻留约束强的行业（金融、医疗、政府）现在可以在合规边界内直接使用前沿模型，无需牺牲能力换取合规。对Agentic工作流而言，这意味着敏感上下文可以在本地闭环处理，架构设计上可将推理层与公有云彻底解耦。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}
