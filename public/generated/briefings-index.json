@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-04",
     "2026-12-03",
     "2026-12-02",
     "2026-11-30",
@@ -296,6 +297,26 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-04": {
+      "briefingIds": [
+        "rss-2026-12-04"
+      ],
+      "insightIds": [
+        "rss-2026-12-04-01-commitment-tuning-training-reasoning-models-without-annotated-rationales",
+        "rss-2026-12-04-02-november-sponsors-only-newsletter",
+        "rss-2026-12-04-03-quoting-matthew-prince",
+        "rss-2026-12-04-04-claude-still-falls-for-old-jailbreak-exploits",
+        "rss-2026-12-04-05-vercel-cli-supports-oidc-token-exchange",
+        "rss-2026-12-04-06-builds-now-initialize-up-to-14s-faster",
+        "rss-2026-12-04-07-builder-theme-deep-dive-on-grok-bot-10",
+        "rss-2026-12-04-08-builder-theme-claude-on-claude-is-now-on-apple-watch-start-a-voice-conversation-from-your-wr",
+        "rss-2026-12-04-09-builder-theme-thibault-sottiaux-on-my-dot-just-confirmed-that-the-reset-is-done"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-03": {
       "briefingIds": [
         "rss-2026-12-03"
