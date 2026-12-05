@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-05",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -297,6 +298,28 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-05": {
+      "briefingIds": [
+        "rss-2026-12-05"
+      ],
+      "insightIds": [
+        "rss-2026-12-05-01-joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptography",
+        "rss-2026-12-05-02-sierra-completes-3-months-of-work-in-2-days-with-codex",
+        "rss-2026-12-05-03-talk-python-hello-python-315-now-we-can-use-311",
+        "rss-2026-12-05-04-datasette-in-webassembly-using-datasette-lite-datasette-advent-day-4",
+        "rss-2026-12-05-05-amazon-ergo-10-is-now-available-in-token-pass",
+        "rss-2026-12-05-06-vercel-drives-now-supports-named-snapshots",
+        "rss-2026-12-05-07-fantastic-ml-discoveries-and-where-to-find-them",
+        "rss-2026-12-05-08-bair-at-neurips-2026",
+        "rss-2026-12-05-09-builder-theme-inside-ode-with-anthropics-15b-ai-services-bet-eddie-siegel-amp-hugh-wimberly",
+        "rss-2026-12-05-10-builder-theme-thariq-on-really-glad-for-all-the-transparency-from-ai-companies-to-the-public",
+        "rss-2026-12-05-11-builder-theme-garry-tan-on-zero-to-80m-annualized-run-rate-in-7-months-3-cofounders-fleet-of"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-04": {
       "briefingIds": [
         "rss-2026-12-04"
