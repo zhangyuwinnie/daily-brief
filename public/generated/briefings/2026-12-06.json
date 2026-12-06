@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-06",
+  "briefings": [
+    {
+      "id": "rss-2026-12-06",
+      "date": "2026-12-06",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-06",
+      "filePath": "2026-12-06.md",
+      "summaryTopline": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "insightIds": [
+        "rss-2026-12-06-01-datasette-agent-an-ai-assistant-for-analyzing-data-in-sqlite-datasette-advent-day-5",
+        "rss-2026-12-06-02-datasette-llm-02a0",
+        "rss-2026-12-06-03-learnings-from-running-an-llm-honeypot-network",
+        "rss-2026-12-06-04-builder-theme-is-the-saaspocalypse-real-with-basecamp-ceo-jason-fried",
+        "rss-2026-12-06-05-builder-theme-sam-altman-on-very-much-appreciate-this-from-anthropic",
+        "rss-2026-12-06-06-builder-theme-peter-steinberger-on-bitter-lesson-strikes-again-latest-gen-models-dont-need-my-clis-any"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-06-01-datasette-agent-an-ai-assistant-for-analyzing-data-in-sqlite-datasette-advent-day-5",
+      "briefingId": "rss-2026-12-06",
+      "date": "2026-12-06",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "publishedDate": "2026-12-05",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "summary": "Simon Willison 发布 Datasette Agent，这是一个基于 LLM 的 Datasette AI 助手，能通过自然语言探索和分析 SQLite 数据库，并演示了它与 Datasette Charts 的集成，例如自动为图表添加注释以解释数据缺口。",
+      "take": "该架构将 LLM 直接嵌入数据探索工具层，让 agent 既能查询 SQLite 又能驱动可视化组件（如 Charts），实现了从自然语言提问到图表标注的端到端闭环。对构建者而言，关键信号是：agent 的能力边界正从\"生成文本\"扩展到\"操作具体 UI 组件并产出可解释的可视化结果\"。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-06-02-datasette-llm-02a0",
+      "briefingId": "rss-2026-12-06",
+      "date": "2026-12-06",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "publishedDate": "2026-12-05",
+      "title": "datasette-llm 0.2a0",
+      "summary": "datasette-llm 0.2a0 为 Datasette 新增 datasette llm 子命令，将标准 LLM 命令集内置化，使通过 Homebrew 或 uv tool install 安装的环境无需依赖 $PATH 中的独立 LLM 工具即可配置 API Key。",
+      "take": "插件化封装命令行工具可消除安装方式导致的依赖路径断裂，使 agent 相关能力在宿主应用内自包含、可复现。对构建者而言，应优先将外部 LLM 工具链收敛为宿主应用的子命令，以保证跨分发渠道的一致运行环境。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-06-03-learnings-from-running-an-llm-honeypot-network",
+      "briefingId": "rss-2026-12-06",
+      "date": "2026-12-06",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://vectoral.com/blog/llm-honeypot-network",
+      "publishedDate": "2026-12-05",
+      "title": "Learnings from running an LLM honeypot network",
+      "summary": "开发者通过部署LLM蜜罐网络，观察到攻击者如何利用提示注入、越狱和自动化探测等手段攻击对话式接口，并收集了真实的对抗性输入数据。",
+      "take": "对话式接口的攻击面与传统API截然不同，提示注入和越狱是主要威胁向量。LLM应用需要专门的防御层（输入过滤、输出审计、行为监控）而非简单的认证授权。蜜罐网络可作为持续收集对抗样本、迭代防御策略的有效基础设施。",
+      "topics": [
+        "Learning Resource"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-06-04-builder-theme-is-the-saaspocalypse-real-with-basecamp-ceo-jason-fried",
+      "briefingId": "rss-2026-12-06",
+      "date": "2026-12-06",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "AI & I by Every",
+      "sourceUrl": "https://www.youtube.com/watch?v=8EVMh017XPk",
+      "title": "Builder Theme: Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "summary": "Basecamp CEO Jason Fried指出，尽管AI代理能快速生成代码，但产品仍需清晰的愿景与边界，否则功能蔓延将导致“产品郊区化”，这成为AI时代构建者面临的新挑战。",
+      "take": "在AI降低构建门槛后，工程重心从实现转向约束：必须用产品愿景和明确边界主动对抗功能蔓延，否则快速生成能力反而会稀释产品完整性。开发者应把“防止蔓延”作为与AI协作的核心工作流，而非事后清理。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-06-05-builder-theme-sam-altman-on-very-much-appreciate-this-from-anthropic",
+      "briefingId": "rss-2026-12-06",
+      "date": "2026-12-06",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Sam Altman",
+      "sourceUrl": "https://x.com/sama/status/2129286759980941733",
+      "title": "Builder Theme: Sam Altman on Very much appreciate this from Anthropic!",
+      "summary": "Sam Altman在X上公开对Anthropic的某项举措表示感谢，但推文仅含致谢与一个指向Anthropic内容的短链接，未披露具体技术细节或机制。",
+      "take": "该推文本身无工程信号，仅表明OpenAI与Anthropic在公开层面存在正向互动；对构建者而言，有价值的实体信息位于被缩短的外部链接中，需直接追踪该链接原文而非依赖此条社交动态。因缺乏可验证的技术内容，本条不宜作为架构或工作流决策依据。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-06-06-builder-theme-peter-steinberger-on-bitter-lesson-strikes-again-latest-gen-models-dont-need-my-clis-any",
+      "briefingId": "rss-2026-12-06",
+      "date": "2026-12-06",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Peter Steinberger",
+      "sourceUrl": "https://x.com/steipete/status/2129344796506657146",
+      "title": "Builder Theme: Peter Steinberger on bitter lesson strikes again. Latest gen models don’t need my clis any...",
+      "summary": "Peter Steinberger 指出，最新一代模型无需依赖为其定制的 CLI 工具，即可直接解析并操作 SQLite 数据库，再次印证了“苦涩教训”。",
+      "take": "随着基础模型原生能力的提升，围绕特定工具链构建的封装层正在贬值，开发者应将精力从定制适配层转向数据可达性与系统底层集成，而非假设模型必须依赖定制化工具。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}

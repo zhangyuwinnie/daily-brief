@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-06",
     "2026-12-05",
     "2026-12-04",
     "2026-12-03",
@@ -298,6 +299,23 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-06": {
+      "briefingIds": [
+        "rss-2026-12-06"
+      ],
+      "insightIds": [
+        "rss-2026-12-06-01-datasette-agent-an-ai-assistant-for-analyzing-data-in-sqlite-datasette-advent-day-5",
+        "rss-2026-12-06-02-datasette-llm-02a0",
+        "rss-2026-12-06-03-learnings-from-running-an-llm-honeypot-network",
+        "rss-2026-12-06-04-builder-theme-is-the-saaspocalypse-real-with-basecamp-ceo-jason-fried",
+        "rss-2026-12-06-05-builder-theme-sam-altman-on-very-much-appreciate-this-from-anthropic",
+        "rss-2026-12-06-06-builder-theme-peter-steinberger-on-bitter-lesson-strikes-again-latest-gen-models-dont-need-my-clis-any"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-05": {
       "briefingIds": [
         "rss-2026-12-05"
