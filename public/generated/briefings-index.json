@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-07",
     "2026-12-06",
     "2026-12-05",
     "2026-12-04",
@@ -299,6 +300,25 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-07": {
+      "briefingIds": [
+        "rss-2026-12-07"
+      ],
+      "insightIds": [
+        "rss-2026-12-07-01-the-llm-cli-tool-with-reasoning-openai-endpoints-and-integration-with-datasette-datasette-advent-day-7",
+        "rss-2026-12-07-02-a-web-app-for-running-live-transcription-through-cohere-transcribe-2",
+        "rss-2026-12-07-03-copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+        "rss-2026-12-07-04-workflow-sdk-adds-durable-rate-limits",
+        "rss-2026-12-07-05-stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+        "rss-2026-12-07-06-builder-theme-neurips-2026-preview-alphaxivs-top-100-papers-of-2026",
+        "rss-2026-12-07-07-builder-theme-sam-altman-on-if-you-get-a-plus-subscription-and-ask-your-dot-to-find-ways-to-save",
+        "rss-2026-12-07-08-builder-theme-guillermo-rauch-on-contrary-to-what-youd-think-the-proliferation-of-superintelligent-a"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-06": {
       "briefingIds": [
         "rss-2026-12-06"

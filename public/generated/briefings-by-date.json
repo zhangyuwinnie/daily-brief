@@ -57390,5 +57390,180 @@
         "isTopSignal": false
       }
     ]
+  },
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "briefings": [
+      {
+        "id": "rss-2026-12-07",
+        "date": "2026-12-07",
+        "sourceType": "rss",
+        "title": "Daily Briefing: 2026-12-07",
+        "filePath": "2026-12-07.md",
+        "summaryTopline": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+        "insightIds": [
+          "rss-2026-12-07-01-the-llm-cli-tool-with-reasoning-openai-endpoints-and-integration-with-datasette-datasette-advent-day-7",
+          "rss-2026-12-07-02-a-web-app-for-running-live-transcription-through-cohere-transcribe-2",
+          "rss-2026-12-07-03-copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+          "rss-2026-12-07-04-workflow-sdk-adds-durable-rate-limits",
+          "rss-2026-12-07-05-stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+          "rss-2026-12-07-06-builder-theme-neurips-2026-preview-alphaxivs-top-100-papers-of-2026",
+          "rss-2026-12-07-07-builder-theme-sam-altman-on-if-you-get-a-plus-subscription-and-ask-your-dot-to-find-ways-to-save",
+          "rss-2026-12-07-08-builder-theme-guillermo-rauch-on-contrary-to-what-youd-think-the-proliferation-of-superintelligent-a"
+        ]
+      }
+    ],
+    "insights": [
+      {
+        "id": "rss-2026-12-07-01-the-llm-cli-tool-with-reasoning-openai-endpoints-and-integration-with-datasette-datasette-advent-day-7",
+        "briefingId": "rss-2026-12-07",
+        "date": "2026-12-07",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/7/llm/",
+        "publishedDate": "2026-12-07",
+        "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+        "summary": "Simon Willison 展示了 LLM CLI 工具 0.32 版本的两项核心功能：一是将模型的推理 token 以灰色文本输出到标准错误并可通过 Python API 访问，二是通过 llm openai endpoint 命令以单条指令对接任意 OpenAI 兼容 API 端点（结合 uvx 无需预装）。",
+        "take": "推理 token 被降级为标准错误流与 API 可读数据，使 CLI 和 Python 工作流可直接消费模型思维链，而非仅看最终输出。单命令对接任意 OpenAI 兼容端点显著降低了多模型切换成本，对构建模型无关的 agent 与评估管线具有直接工程价值。",
+        "topics": [
+          "Agents",
+          "Evals",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-07-02-a-web-app-for-running-live-transcription-through-cohere-transcribe-2",
+        "briefingId": "rss-2026-12-07",
+        "date": "2026-12-07",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+        "publishedDate": "2026-12-07",
+        "title": "A web app for running live transcription through Cohere Transcribe 2",
+        "summary": "Cohere发布Apache 2.0许可的Transcribe 2系列语音转文本模型（4.32GB完整版与933MB Nano版），开发者借助Claude Opus 5.5通过手机远程控制MacBook完成模型安装并构建支持实时转录的Web应用。",
+        "take": "小体积开源ASR模型（Nano仅933MB）使端侧或本地实时转录部署门槛大幅降低；配合远程Agent控制（Claude Code Remote Control）与Tailscale预览，开发者可在移动端完成从模型部署到应用迭代的全流程，形成“手机指挥、本地执行”的新型开发范式。",
+        "topics": [
+          "Coding Agents",
+          "Agents"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-07-03-copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+        "briefingId": "rss-2026-12-07",
+        "date": "2026-12-07",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "The GitHub Blog",
+        "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "publishedDate": "2026-12-07",
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "summary": "GitHub Copilot Fusion 通过为代理编码任务的每一轮动态选择模型、工作流和推理力度，在 Artificial Analysis Coding Agent Index 上以三分之一成本排名第一。",
+        "take": "核心工程启示是：代理编码的性能瓶颈不再只取决于单一模型，而在于按交互轮次动态路由模型与推理预算的编排架构。这为构建低成本高竞争力的代理工作流提供了可复用的范式：用细粒度调度替代固定模型栈。",
+        "topics": [
+          "Coding Agents",
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-07-04-workflow-sdk-adds-durable-rate-limits",
+        "briefingId": "rss-2026-12-07",
+        "date": "2026-12-07",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+        "publishedDate": "2026-12-08",
+        "title": "Workflow SDK adds durable rate limits",
+        "summary": "Vercel 的 Workflow SDK 新增实验性 experimental_rateLimit()，通过项目与环境共享的持久化 Key 实施跨运行限流，在调用步骤前插入限流逻辑，使超额调用像 sleep() 一样挂起运行而不消耗计算资源。",
+        "take": "限流与工作流运行时原语（sleep）统一，意味着并发速率控制成为调度层的内建能力，长等待无需占用 compute。对 Builder 而言，调用外部模型或 API 的限流可直接在工作流定义中声明式编排，无需外挂限流器或自行维护共享状态。",
+        "topics": [
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-07-05-stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+        "briefingId": "rss-2026-12-07",
+        "date": "2026-12-07",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+        "publishedDate": "2026-12-07",
+        "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+        "summary": "Vercel Labs 发布开源工具 screen-relay，可将 Vercel Sandbox 的完整桌面（含浏览器、Blender、游戏或终端）实时串流至浏览器或聊天客户端，并支持通过 CLI 远程控制或与 Agent 协同操作。",
+        "take": "这为 Agent 提供了可视化、可实时干预的图形化运行环境，开发者既能监督 Agent 操作桌面，也能与其并行协作。屏幕串流能力可结合 MCP 集成到聊天客户端，使多模态 Agent 的观测与人工接管流程标准化。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-07-06-builder-theme-neurips-2026-preview-alphaxivs-top-100-papers-of-2026",
+        "briefingId": "rss-2026-12-07",
+        "date": "2026-12-07",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Latent Space",
+        "sourceUrl": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+        "title": "Builder Theme: NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+        "summary": "alphaXiv团队在NeurIPS 2026前瞻中基于其Top 100论文榜单指出，强化学习仍是研究主流但预训练出现强势回归，且智能体已具备自动编写高性能GPU内核的能力，部分新模型架构发生根本性变革而非简单版本迭代。",
+        "take": "智能体自动编写内核的能力跃升意味着底层算子优化正从人工专家向Agent工作流转移，可直接接入编译与性能调优链路。同时预训练回归提示架构级创新（如非增量式的全新结构）仍是突破性能瓶颈的关键路径，构建者应重新评估预训练投入与Agent驱动代码生成的协同设计。",
+        "topics": [
+          "Agents",
+          "Evals",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-07-07-builder-theme-sam-altman-on-if-you-get-a-plus-subscription-and-ask-your-dot-to-find-ways-to-save",
+        "briefingId": "rss-2026-12-07",
+        "date": "2026-12-07",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Sam Altman",
+        "sourceUrl": "https://x.com/sama/status/2129644484980085159",
+        "title": "Builder Theme: Sam Altman on If you get a plus subscription, and ask your dot to find ways to save...",
+        "summary": "Sam Altman提出，ChatGPT Plus订阅用户可让模型代理自动执行取消未使用订阅、查找可退款项、协商降低费率等任务，以节省开支。",
+        "take": "这标志着模型正从被动问答转向在授权范围内执行多步骤真实财务操作的代理模式；构建者应关注代理调用支付、账户与协商API的权限边界、操作可审计性及失败回滚机制。",
+        "topics": [
+          "Agents"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-07-08-builder-theme-guillermo-rauch-on-contrary-to-what-youd-think-the-proliferation-of-superintelligent-a",
+        "briefingId": "rss-2026-12-07",
+        "date": "2026-12-07",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Guillermo Rauch",
+        "sourceUrl": "https://x.com/rauchg/status/2129643931940147708",
+        "title": "Builder Theme: Guillermo Rauch on Contrary to what you'd think, the proliferation of superintelligent a...",
+        "summary": "Guillermo Rauch提出反直觉观点：超级智能体的大规模普及将创造压倒性富足并释放人类时间，使工作更趋异步化。",
+        "take": "从工程视角看，该论点隐含一个架构假设：智能体集群承担同步协调与执行负担，人类工作流转向异步编排层。对构建者而言，关键信号是将系统设计重心从人机实时交互转向任务委派、异步结果聚合与多智能体调度基础设施。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      }
+    ]
   }
 }
