@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-08",
+  "briefings": [
+    {
+      "id": "rss-2026-12-08",
+      "date": "2026-12-08",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-08",
+      "filePath": "2026-12-08.md",
+      "summaryTopline": "Scaling a coordinated response to critical vulnerabilities",
+      "insightIds": [
+        "rss-2026-12-08-01-scaling-a-coordinated-response-to-critical-vulnerabilities",
+        "rss-2026-12-08-02-perplexity-builds-and-secures-ai-search-with-codex-and-daybreak",
+        "rss-2026-12-08-03-earshot-speech-to-text-that-stays-on-your-device",
+        "rss-2026-12-08-04-quoting-anthropic",
+        "rss-2026-12-08-05-local-llm-development-is-here",
+        "rss-2026-12-08-06-giving-new-grads-tokens-to-build-the-future",
+        "rss-2026-12-08-07-gemini-nano-banana-3-now-available-on-ai-gateway",
+        "rss-2026-12-08-08-builder-theme-how-to-build-a-factory-for-one-patient-fred-parietti-multiply-labs",
+        "rss-2026-12-08-09-builder-theme-josh-woodward-on-neon-has-unlocked-a-new-era-of-coding-and-easter-eggs-fun-awaits",
+        "rss-2026-12-08-10-builder-theme-guillermo-rauch-on-every-3-months-vercel-is-adding-more-deployments-than-the-first-10-y"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-08-01-scaling-a-coordinated-response-to-critical-vulnerabilities",
+      "briefingId": "rss-2026-12-08",
+      "date": "2026-12-08",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
+      "publishedDate": "2026-12-08",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "OpenAI披露利用Codex协调漏洞响应流程,在补丁发布前跨软件产品评估风险并测试防御措施。",
+      "take": "将LLM驱动的代码智能体嵌入安全响应闭环,可在官方修复缺失时完成风险分级与防御验证,这标志着Agent从被动代码生成转向主动安全态势感知与自动化攻防演练,值得在CI/CD与漏洞管理流程中复用该模式。",
+      "topics": [
+        "Coding Agents",
+        "Agents",
+        "Evals",
+        "Security"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-08-02-perplexity-builds-and-secures-ai-search-with-codex-and-daybreak",
+      "briefingId": "rss-2026-12-08",
+      "date": "2026-12-08",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "publishedDate": "2026-12-08",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "Perplexity将OpenAI的Codex与Daybreak集成到其工程流程中用于软件开发，同时用户侧通过GPT-6 Astra与GPT-6 Sol完成复杂任务。",
+      "take": "AI搜索产品的工程化正拆分为两条并行路径：用户侧依赖推理模型处理复杂查询，开发侧则用专用代码代理承担构建与安全加固。对AI构建者而言，这意味着应将代码生成与安全审查纳入统一的代理工作流，而非作为独立工具链。",
+      "topics": [
+        "Coding Agents",
+        "Agents",
+        "Retrieval",
+        "Security",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-08-03-earshot-speech-to-text-that-stays-on-your-device",
+      "briefingId": "rss-2026-12-08",
+      "date": "2026-12-08",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "publishedDate": "2026-12-08",
+      "title": "Earshot: speech to text that stays on your device",
+      "summary": "开发者利用 Opus 5.5 将 Cohere Transcript 2 Nano 语音模型移植到 ONNX 并量化为 4 位，压缩至约 290MB，从而能在浏览器中通过 WebAssembly 实现完全本地的实时语音转录。",
+      "take": "模型量化与格式转换（ONNX+4-bit）使大模型体积缩减至可在浏览器端运行，推动端侧 AI 推理的可行性边界。开发者可借此将语音转录等能力完全本地化，摆脱云端依赖与隐私顾虑，并利用 AI 编码代理加速模型移植与优化工作流。",
+      "topics": [
+        "Coding Agents",
+        "Agents",
+        "Security",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-08-04-quoting-anthropic",
+      "briefingId": "rss-2026-12-08",
+      "date": "2026-12-08",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "publishedDate": "2026-12-08",
+      "title": "Quoting Anthropic",
+      "summary": "Anthropic更新使用政策，禁止使用Claude开发破解广泛使用密码学的新方法或改进方法，或解决其安全所依赖的数学问题。",
+      "take": "模型提供商正通过使用政策在密码分析等高敏感领域设置前置约束，可能形成合规护栏先于技术能力的范式。构建者需在安全研究或密码学相关工作流中评估模型使用边界与替代方案。",
+      "topics": [
+        "Evals",
+        "Security",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-08-05-local-llm-development-is-here",
+      "briefingId": "rss-2026-12-08",
+      "date": "2026-12-08",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "publishedDate": "2026-12-07",
+      "title": "Local LLM development is here?",
+      "summary": "某开发者在博客中记录其基于本地运行的开源LLM搭建完整开发工作流，并通过Hacker News引发关于本地LLM能否替代云端API的讨论。",
+      "take": "本地LLM的信号价值在于隐私可控、零边际调用成本与离线可用，但工程可行性取决于显存容量与量化精度之间的取舍。对构建者而言，值得验证本地推理在Agent循环中的延迟与工具调用稳定性，而非仅比较基准分数。",
+      "topics": [
+        "Agents",
+        "Evals",
+        "Security",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-08-06-giving-new-grads-tokens-to-build-the-future",
+      "briefingId": "rss-2026-12-08",
+      "date": "2026-12-08",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+      "publishedDate": "2026-12-08",
+      "title": "Giving new grads tokens to build the future",
+      "summary": "Vercel与New Work Foundation合作，向应届毕业生提供token资源，使其能借助agent和LLM工具直接构建AI原生应用。",
+      "take": "提供token配额实质上是为新毕业生降低AI开发门槛，使其以agent-first工作流起步。这一模式若推广，将推动更多组织将LLM API成本作为人才基础设施而非运营开支来配置。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-08-07-gemini-nano-banana-3-now-available-on-ai-gateway",
+      "briefingId": "rss-2026-12-08",
+      "date": "2026-12-08",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+      "publishedDate": "2026-12-08",
+      "title": "Gemini Nano Banana 3 now available on AI Gateway",
+      "summary": "Google的Gemini Nano Banana 3图像模型通过Vercel AI Gateway上线，支持基于文本生成图像、按指令编辑现有图像、最高4K输出及图像超分，开发者可通过AI SDK的generateText或streamText以文件形式接收结果，并在responseFormat中配置输出尺寸、宽高比和透明背景。",
+      "take": "图像生成被抽象为与文本生成同构的SDK调用，多模态输出可直接进入现有工具链。新增的thinkingLevel参数将推理预算与出图延迟解耦，为按场景调节速度与质量提供了工程抓手。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-08-08-builder-theme-how-to-build-a-factory-for-one-patient-fred-parietti-multiply-labs",
+      "briefingId": "rss-2026-12-08",
+      "date": "2026-12-08",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Latent Space",
+      "sourceUrl": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+      "title": "Builder Theme: 🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "summary": "Multiply Labs创始人Fred Parietti指出，机器人技能学习正从昂贵且难以规模化的遥操作数据采集农场模式，转向利用易获取、可扩展的视频数据进行训练，尽管视频信息密度最低（缺乏接触力与扭矩数据）。",
+      "take": "数据采集策略需权衡信息密度与规模成本：遥操作提供高保真的接触与力反馈数据但难以互联网级扩展，视频虽信息量最少却因零干扰、易采集而具备规模化优势。构建机器人或具身智能数据管线时，应优先设计可大规模部署的被动采集路径，而非依赖高成本人工遥操作。",
+      "topics": [],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-08-09-builder-theme-josh-woodward-on-neon-has-unlocked-a-new-era-of-coding-and-easter-eggs-fun-awaits",
+      "briefingId": "rss-2026-12-08",
+      "date": "2026-12-08",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Josh Woodward",
+      "sourceUrl": "https://x.com/joshwoodward/status/2129985085416042684",
+      "title": "Builder Theme: Josh Woodward on Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :)",
+      "summary": "Josh Woodward 宣布 Neon 平台解锁了全新的编程时代与彩蛋功能，暗示其底层开发范式发生根本性转变。",
+      "take": "Neon 的更新可能意味着面向 AI 构建者的工具链或代码执行环境出现架构级跃迁，需关注其是否引入新的 Agent 工作流或运行时抽象。开发者应直接验证 Neon 的新编码机制与彩蛋所暗示的隐藏能力，而非停留在表层宣传。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-08-10-builder-theme-guillermo-rauch-on-every-3-months-vercel-is-adding-more-deployments-than-the-first-10-y",
+      "briefingId": "rss-2026-12-08",
+      "date": "2026-12-08",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Guillermo Rauch",
+      "sourceUrl": "https://x.com/rauchg/status/2129983256737259716",
+      "title": "Builder Theme: Guillermo Rauch on Every 3 months, Vercel is adding more deployments than the first 10 y...",
+      "summary": "Vercel CEO Guillermo Rauch披露，Vercel目前每3个月新增的部署量已超过其成立前10年部署量的总和，反映出平台部署规模的指数级增长。",
+      "take": "部署频率的指数级跃升表明AI驱动的开发工作流正将软件交付推向持续高频模式，构建者需重新评估CI/CD管道、边缘基础设施与成本模型的伸缩性，以应对每季度超越十年累积量的部署负载。",
+      "topics": [
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}
