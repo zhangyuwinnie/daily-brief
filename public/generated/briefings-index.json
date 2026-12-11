@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-10",
     "2026-12-09",
     "2026-12-08",
     "2026-12-07",
@@ -302,6 +303,26 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-10": {
+      "briefingIds": [
+        "rss-2026-12-10"
+      ],
+      "insightIds": [
+        "rss-2026-12-10-01-investing-in-san-francisco",
+        "rss-2026-12-10-02-honoring-human-rights-defenders",
+        "rss-2026-12-10-03-quoting-claude-model-4",
+        "rss-2026-12-10-04-datasette-llama-server-mac-111a0",
+        "rss-2026-12-10-05-is-your-son-an-open-source-ai-hacker",
+        "rss-2026-12-10-06-gemini-transcribe-1",
+        "rss-2026-12-10-07-builder-theme-is-ai-a-bubble-a-vc-and-a-hedge-fund-ceo-weigh-in",
+        "rss-2026-12-10-08-builder-theme-claude-on-introducing-explore-a-new-page-in-claude-for-finding-artifacts-peopl",
+        "rss-2026-12-10-09-builder-theme-amanda-askell-on-i-think-we-should-jointly-agree-to-a-moratorium-on-all-personal-and-i"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-09": {
       "briefingIds": [
         "rss-2026-12-09"
