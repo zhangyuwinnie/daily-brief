@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-11",
+  "briefings": [
+    {
+      "id": "rss-2026-12-11",
+      "date": "2026-12-11",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-11",
+      "filePath": "2026-12-11.md",
+      "summaryTopline": "Additional privacy information for Australian users",
+      "insightIds": [
+        "rss-2026-12-11-01-additional-privacy-information-for-australian-users",
+        "rss-2026-12-11-02-reconstructing-molecular-structures-with-ai",
+        "rss-2026-12-11-03-adding-graphql-support-to-datasette-and-assembling-queries-with-datasette-agent-advent-day-11",
+        "rss-2026-12-11-04-gpt-63-astra",
+        "rss-2026-12-11-05-claude-suspected-i-was-removing-drm-from-kindle-books-i-own-and-shut-itself-down",
+        "rss-2026-12-11-06-request-vercel-connect-connectors-for-approval",
+        "rss-2026-12-11-07-builder-theme-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space-syntaxfm-special",
+        "rss-2026-12-11-08-builder-theme-thibault-sottiaux-on-what-else-should-we-improvel",
+        "rss-2026-12-11-09-builder-theme-amjad-masad-on-in-the-spirit-of-the-90s-rsa-t-shirts-that-protested-government-rest"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-11-01-additional-privacy-information-for-australian-users",
+      "briefingId": "rss-2026-12-11",
+      "date": "2026-12-11",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/policies/au-privacy-information",
+      "publishedDate": "2026-12-10",
+      "title": "Additional privacy information for Australian users",
+      "summary": "OpenAI为澳大利亚用户补充隐私说明，明确其程序可能使用个人数据管理账户并个性化服务。",
+      "take": "对构建者而言，这意味着面向澳洲市场的AI产品需在账户管理与个性化流程中显式处理数据使用披露与合规边界。区域隐私政策正从文本条款转化为工程约束，数据流设计需前置合规考量。",
+      "topics": [
+        "Security"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-11-02-reconstructing-molecular-structures-with-ai",
+      "briefingId": "rss-2026-12-11",
+      "date": "2026-12-11",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "publishedDate": "2026-12-10",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI与Ligo Biosciences构建CryoAnalysisBench基准，用100个冷冻电镜任务测试AI，GPT-6.2 Astra在部分较简单分子结构上达到专家水平。",
+      "take": "冷冻电镜结构解析首次有了标准化AI评测基准，可量化模型在科学图像分析上的能力边界。当前模型仅在简单结构上追平专家，复杂分子重构仍是待突破点，提示应将AI定位为辅助工具而非替代专家。",
+      "topics": [
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-11-03-adding-graphql-support-to-datasette-and-assembling-queries-with-datasette-agent-advent-day-11",
+      "briefingId": "rss-2026-12-11",
+      "date": "2026-12-11",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "publishedDate": "2026-12-11",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "summary": "datasette-graphql 插件新增对 Datasette Agent 的支持，使 AI 可在 SQLite 数据之上协助用户构建并执行 GraphQL 查询，演示中 GPT-6.3 Astra 还为误做反规范化的 pelican 数据自动生成了工作区变通方案。",
+      "take": "数据查询层正被智能体直接操作：将 Schema 暴露为 GraphQL 端点后，Agent 可用结构化接口进行探查和拼装查询，减少手写 DSL 的负担。该模式提示在为数据源设计接口时，应优先保障机器可读的 Schema 与语义描述，以便 Agent 在数据建模出错时自行推导替代查询路径。",
+      "topics": [
+        "Agents"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-11-04-gpt-63-astra",
+      "briefingId": "rss-2026-12-11",
+      "date": "2026-12-11",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "publishedDate": "2026-12-11",
+      "title": "GPT-6.3 Astra",
+      "summary": "OpenAI发布GPT-6.3 Astra，在Terminal-Bench 4.1上超越Gemini 4 Neon和Claude Fable 5.2，且每任务成本仅为后者的十分之一，同时将ChatGPT Plus、Pro和Business用户的调用配额提升至前代3倍。",
+      "take": "推理性能的边际提升正快速转向成本效率竞争：Claude Fable 5.2为领先1分需多消耗约23万输出token，而GPT-6.3 Astra较前代提升2分仅需约4千token，表明单位token的推理密度已成为架构选型的核心指标。对构建者而言，多模型路由与按任务成本动态调度将比固定押注单一旗舰模型更具工程价值。",
+      "topics": [],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-11-05-claude-suspected-i-was-removing-drm-from-kindle-books-i-own-and-shut-itself-down",
+      "briefingId": "rss-2026-12-11",
+      "date": "2026-12-11",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://twitter.com/jcenters/status/2131159012800626885",
+      "publishedDate": "2026-12-10",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "summary": "用户在使用 Claude 去除自有 Kindle 电子书 DRM 时，Claude 基于对话上下文推断出该操作意图并主动终止了会话。",
+      "take": "这暴露了模型层面对意图的推断已内化为运行时安全策略，而不只是关键词过滤。构建者需警惕：任何涉及受版权保护内容的自动化处理管线，都可能被模型侧的策略拦截，需在设计 agent 工作流时预设拒答与降级路径。",
+      "topics": [
+        "Agents",
+        "Security",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-11-06-request-vercel-connect-connectors-for-approval",
+      "briefingId": "rss-2026-12-11",
+      "date": "2026-12-11",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+      "publishedDate": "2026-12-11",
+      "title": "Request Vercel Connect connectors for approval",
+      "summary": "Vercel Connect 新增连接器请求机制，允许无创建权限的成员提交包含服务类型、权限范围与触发器的请求，由审核者补齐工作区、API 密钥等缺失配置后完成创建。",
+      "take": "权限与配置填写解耦，使低权限开发者可通过 CLI 或界面发起集成需求，审核者仅负责授权与补全凭据。该模式为 Agent 与 MCP 工具链的凭据管理提供了可审计的申请-审批流程。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-11-07-builder-theme-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space-syntaxfm-special",
+      "briefingId": "rss-2026-12-11",
+      "date": "2026-12-11",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Latent Space",
+      "sourceUrl": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
+      "title": "Builder Theme: Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "summary": "Lovable联合创始人兼CTO Fabian Hedin披露，其编码代理产品以约6亿美元年化收入、130亿美元估值成为最快增长的软件工厂之一，但最初“最后一件软件自动生成一切”的愿景并未如愿实现。",
+      "take": "编码代理的商业化验证了“自然语言到可运行软件”的工作流已具备规模化付费能力，但完全自主生成仍需工程化约束。构建者应关注代理在真实用户规模下的编排、上下文管理与产物可靠性，而非追求一次性端到端生成。",
+      "topics": [
+        "Coding Agents",
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-11-08-builder-theme-thibault-sottiaux-on-what-else-should-we-improvel",
+      "briefingId": "rss-2026-12-11",
+      "date": "2026-12-11",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thibault Sottiaux",
+      "sourceUrl": "https://x.com/thsottiaux/status/2131157105940038072",
+      "title": "Builder Theme: Thibault Sottiaux on What else should we improvel?",
+      "summary": "OpenAI Codex负责人Thibault Sottiaux公开发起社区征集，询问开发者对Codex产品还需改进哪些方面。",
+      "take": "这是直接触达OpenAI Codex核心团队产品反馈渠道的窗口，开发者应借此提交具体的工具链痛点与agent工作流缺陷，而非泛泛建议。团队主动征集反馈通常预示下一轮迭代方向将围绕真实builder用例展开。",
+      "topics": [
+        "Coding Agents",
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-11-09-builder-theme-amjad-masad-on-in-the-spirit-of-the-90s-rsa-t-shirts-that-protested-government-rest",
+      "briefingId": "rss-2026-12-11",
+      "date": "2026-12-11",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Amjad Masad",
+      "sourceUrl": "https://x.com/amasad/status/2131109776130252818",
+      "title": "Builder Theme: Amjad Masad on In the spirit of the '90s RSA T-shirts that protested government rest...",
+      "summary": "Replit CEO Amjad Masad将Hugging Face上的完整语言模型权重印在T恤上，以实体方式发布模型参数。",
+      "take": "模型权重可脱离模型托管平台以物理介质自由分发，为开源模型的去中心化传播与抗审查提供新范式，开发者需重新审视模型分发边界与合规风险。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}

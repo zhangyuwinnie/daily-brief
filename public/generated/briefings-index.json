@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-11",
     "2026-12-10",
     "2026-12-09",
     "2026-12-08",
@@ -303,6 +304,26 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-11": {
+      "briefingIds": [
+        "rss-2026-12-11"
+      ],
+      "insightIds": [
+        "rss-2026-12-11-01-additional-privacy-information-for-australian-users",
+        "rss-2026-12-11-02-reconstructing-molecular-structures-with-ai",
+        "rss-2026-12-11-03-adding-graphql-support-to-datasette-and-assembling-queries-with-datasette-agent-advent-day-11",
+        "rss-2026-12-11-04-gpt-63-astra",
+        "rss-2026-12-11-05-claude-suspected-i-was-removing-drm-from-kindle-books-i-own-and-shut-itself-down",
+        "rss-2026-12-11-06-request-vercel-connect-connectors-for-approval",
+        "rss-2026-12-11-07-builder-theme-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space-syntaxfm-special",
+        "rss-2026-12-11-08-builder-theme-thibault-sottiaux-on-what-else-should-we-improvel",
+        "rss-2026-12-11-09-builder-theme-amjad-masad-on-in-the-spirit-of-the-90s-rsa-t-shirts-that-protested-government-rest"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-10": {
       "briefingIds": [
         "rss-2026-12-10"
