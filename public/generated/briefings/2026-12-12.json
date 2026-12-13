@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-12",
+  "briefings": [
+    {
+      "id": "rss-2026-12-12",
+      "date": "2026-12-12",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-12",
+      "filePath": "2026-12-12.md",
+      "summaryTopline": "datasette-auth-atproto 0.1",
+      "insightIds": [
+        "rss-2026-12-12-01-datasette-auth-atproto-01",
+        "rss-2026-12-12-02-datasette-graphql-32a0",
+        "rss-2026-12-12-03-how-us-and-chinese-llms-build-on-each-other",
+        "rss-2026-12-12-04-builder-theme-every-piece-of-software-will-need-to-be-rewritten-matan-grinberg-factory",
+        "rss-2026-12-12-05-builder-theme-thibault-sottiaux-on-fun-fact-3x-usage-for-gpt-63-astra-means-that-the-resets-hit-3x-har",
+        "rss-2026-12-12-06-builder-theme-sam-altman-on-gpt-52-launched-a-year-ago-today"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-12-01-datasette-auth-atproto-01",
+      "briefingId": "rss-2026-12-12",
+      "date": "2026-12-12",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "publishedDate": "2026-12-12",
+      "title": "datasette-auth-atproto 0.1",
+      "summary": "Simon Willison 发布 datasette-auth-atproto 0.1 插件，使任意 Datasette 实例可通过 Bluesky 或其他兼容 AT Protocol 的身份标识进行 OAuth 登录。",
+      "take": "AT Protocol 将身份提供方从平台控制的后台配置中解放出来，实现零配置 OAuth 集成；这意味着开发者可将去中心化身份直接嵌入工具链，跳过传统 OAuth 厂商的注册与密钥管理流程。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-12-02-datasette-graphql-32a0",
+      "briefingId": "rss-2026-12-12",
+      "date": "2026-12-12",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "publishedDate": "2026-12-11",
+      "title": "datasette-graphql 3.2a0",
+      "summary": "Simon Willison 发布 datasette-graphql 3.2a0，新增与 Datasette Agent 的可选集成，使 Agent 在同时安装两者后获得辅助编写和测试 GraphQL 查询的工具（issue #110）。",
+      "take": "这代表将领域专用查询语言（GraphQL）封装为 Agent 可调用的工具，把查询构造与验证从人工转移到 Agent 循环中。构建者应关注这种“把 API/DSL 暴露为 Agent 工具”的模式，可显著提升自动化数据访问的可靠性。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-12-03-how-us-and-chinese-llms-build-on-each-other",
+      "briefingId": "rss-2026-12-12",
+      "date": "2026-12-12",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Ahead of AI",
+      "sourceUrl": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "publishedDate": "2026-12-12",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "summary": "现代LLM架构的核心组件（如RMSNorm、SwiGLU、RoPE、GQA等）最早由中美研究实验室分散提出，随后通过论文复现和开源模型权重传播被双方相互吸收进各自的主力模型。",
+      "take": "架构演进并非单点突破而是组件级扩散，团队应追踪各组件（归一化、激活、位置编码、注意力变体）的原始出处与消融数据，而非整体照搬某一“旗舰模型”。开源权重是跨实验室思想迁移的主要通道，评估新模型时应拆解其架构选择以定位真正的工程增量。",
+      "topics": [
+        "Evals"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-12-04-builder-theme-every-piece-of-software-will-need-to-be-rewritten-matan-grinberg-factory",
+      "briefingId": "rss-2026-12-12",
+      "date": "2026-12-12",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "The MAD Podcast with Matt Turck",
+      "sourceUrl": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "title": "Builder Theme: Every Piece of Software Will Need to Be Rewritten - Matan Grinberg (Factory)",
+      "summary": "Factory CEO Matan Grinberg 预测未来6到12个月内几乎所有软件都需重写，背后是AI代理编写软件能力的跃迁式提升。",
+      "take": "软件重写窗口已从多年压缩至数月，工程团队需立即重构代码库以适配AI代理工作流，否则将落后于范式转移。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-12-05-builder-theme-thibault-sottiaux-on-fun-fact-3x-usage-for-gpt-63-astra-means-that-the-resets-hit-3x-har",
+      "briefingId": "rss-2026-12-12",
+      "date": "2026-12-12",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thibault Sottiaux",
+      "sourceUrl": "https://x.com/thsottiaux/status/2131494304573215049",
+      "title": "Builder Theme: Thibault Sottiaux on Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X har...",
+      "summary": "Thibault Sottiaux透露GPT-6.3 Astra的使用量达到3倍，意味着额度重置机制的影响也扩大3倍，并以OpenAI成立11周年为背景宣布重置额度将于太平洋时间晚8点前发放。",
+      "take": "用量配额与重置冲击按3倍线性放大，提示开发者需重新校准调用预算与限流策略。模型代号迭代与配额调整同步推进，构建者应关注重置窗口以规划批量任务。",
+      "topics": [],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-12-06-builder-theme-sam-altman-on-gpt-52-launched-a-year-ago-today",
+      "briefingId": "rss-2026-12-12",
+      "date": "2026-12-12",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Sam Altman",
+      "sourceUrl": "https://x.com/sama/status/2131569901655429287",
+      "title": "Builder Theme: Sam Altman on GPT-5.2 launched a year ago today 🫡",
+      "summary": "Sam Altman在X上发布推文，以纪念GPT-5.2发布一周年。",
+      "take": "该推文仅为纪念性内容，未提供任何技术细节、架构信息或工程更新，对AI构建者无实质参考价值。",
+      "topics": [],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}

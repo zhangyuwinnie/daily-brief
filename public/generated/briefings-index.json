@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-12",
     "2026-12-11",
     "2026-12-10",
     "2026-12-09",
@@ -304,6 +305,23 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-12": {
+      "briefingIds": [
+        "rss-2026-12-12"
+      ],
+      "insightIds": [
+        "rss-2026-12-12-01-datasette-auth-atproto-01",
+        "rss-2026-12-12-02-datasette-graphql-32a0",
+        "rss-2026-12-12-03-how-us-and-chinese-llms-build-on-each-other",
+        "rss-2026-12-12-04-builder-theme-every-piece-of-software-will-need-to-be-rewritten-matan-grinberg-factory",
+        "rss-2026-12-12-05-builder-theme-thibault-sottiaux-on-fun-fact-3x-usage-for-gpt-63-astra-means-that-the-resets-hit-3x-har",
+        "rss-2026-12-12-06-builder-theme-sam-altman-on-gpt-52-launched-a-year-ago-today"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-11": {
       "briefingIds": [
         "rss-2026-12-11"
