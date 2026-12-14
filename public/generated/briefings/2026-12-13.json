@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-13",
+  "briefings": [
+    {
+      "id": "rss-2026-12-13",
+      "date": "2026-12-13",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-13",
+      "filePath": "2026-12-13.md",
+      "summaryTopline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "insightIds": [
+        "rss-2026-12-13-01-shot-scraper-video-to-help-agents-make-videos-of-their-work-datasette-advent-day-13",
+        "rss-2026-12-13-02-gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
+        "rss-2026-12-13-03-builder-theme-how-devin-hit-13b-in-2-years-cognition-ceo-scott-wu-on-agentic-ai",
+        "rss-2026-12-13-04-builder-theme-sam-altman-on-63-astra-can-create-complex-software-systems-discover-new-math-aut",
+        "rss-2026-12-13-05-builder-theme-thibault-sottiaux-on-if-you-have-fomo-and-feel-that-you-are-on-the-wrong-subscription-the"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-13-01-shot-scraper-video-to-help-agents-make-videos-of-their-work-datasette-advent-day-13",
+      "briefingId": "rss-2026-12-13",
+      "date": "2026-12-13",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "publishedDate": "2026-12-13",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "summary": "Simon Willison 发布 shot-scraper video 命令，通过 YAML 描述网页操作序列来录制视频，该格式专为智能体在阅读 --help 输出后自行编写而设计。",
+      "take": "智能体现在可以通过 CLI 自描述帮助信息学习语法，并以声明式 YAML 自主生成工作过程的可视化记录。这降低了智能体自我验证与调试的闭环门槛，可作为可复现的执行证据生成范式。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-13-02-gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
+      "briefingId": "rss-2026-12-13",
+      "date": "2026-12-13",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "publishedDate": "2026-12-13",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "OpenAI的GPT-6.3 Astra在正式开放约48小时内展现出突出的2D/3D动画与建模能力，用户通过ChatGPT iOS应用的全新“Work”会话调用Astra Ultra，仅凭简单提示词即可生成完整动画视频，并可通过推理轨迹观察到其内部叙事与镜头规划过程。",
+      "take": "模型能力正从文本/代码生成向端到端多模态内容生产延伸，提示词到成品视频的链路被大幅压缩。开发者应关注推理轨迹在生成流程中的可观测性，这为构建可调试、可干预的生成式工作流提供了新接口。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-13-03-builder-theme-how-devin-hit-13b-in-2-years-cognition-ceo-scott-wu-on-agentic-ai",
+      "briefingId": "rss-2026-12-13",
+      "date": "2026-12-13",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "No Priors",
+      "sourceUrl": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+      "title": "Builder Theme: How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "summary": "Cognition CEO Scott Wu在No Priors访谈中披露，其AI编程代理Devin在两年内推动公司估值达13亿美元，核心机制是用自主代理端到端执行具体知识工作，而非辅助人类写代码。",
+      "take": "工程信号在于：代理的价值锚点是端到端接管完整任务流，而非单点代码补全；团队应据此重构工作流边界，把可验证的完整知识工作任务整体交给代理，并围绕任务级验收而非代码片段级审查设计工具链。",
+      "topics": [
+        "Coding Agents",
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-13-04-builder-theme-sam-altman-on-63-astra-can-create-complex-software-systems-discover-new-math-aut",
+      "briefingId": "rss-2026-12-13",
+      "date": "2026-12-13",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Sam Altman",
+      "sourceUrl": "https://x.com/sama/status/2131870791688175710",
+      "title": "Builder Theme: Sam Altman on 6.3 Astra can create complex software systems, discover new math, aut...",
+      "summary": "Sam Altman 宣布 6.3 Astra 模型具备创建复杂软件系统、发现新数学、自动化重复性工作、控制机器人等能力。",
+      "take": "若该能力属实，AI 将从代码补全工具升级为能自主构建软件系统与执行物理任务的通用执行体，开发者需重新评估系统架构与 agent 编排边界。",
+      "topics": [
+        "Agents",
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-13-05-builder-theme-thibault-sottiaux-on-if-you-have-fomo-and-feel-that-you-are-on-the-wrong-subscription-the",
+      "briefingId": "rss-2026-12-13",
+      "date": "2026-12-13",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thibault Sottiaux",
+      "sourceUrl": "https://x.com/thsottiaux/status/2131982894872789205",
+      "title": "Builder Theme: Thibault Sottiaux on If you have FOMO and feel that you are on the wrong subscription, the...",
+      "summary": "OpenAI员工Thibault Sottiaux通过私信向担忧订阅选择的开发者免费发放500个Pro 100订阅码，用于试用GPT-6.3 Astra。",
+      "take": "这实质是以人工定向发放方式替代常规开放注册，说明新模型仍处于受限测试阶段。开发者应优先通过私信渠道获取灰度访问权限，而非依赖公开产品页的订阅层级。此举也暗示GPT-6.3 Astra的模型能力与订阅档位强绑定，工具链适配需提前评估Pro 100的配额约束。",
+      "topics": [
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-13",
     "2026-12-12",
     "2026-12-11",
     "2026-12-10",
@@ -305,6 +306,22 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-13": {
+      "briefingIds": [
+        "rss-2026-12-13"
+      ],
+      "insightIds": [
+        "rss-2026-12-13-01-shot-scraper-video-to-help-agents-make-videos-of-their-work-datasette-advent-day-13",
+        "rss-2026-12-13-02-gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
+        "rss-2026-12-13-03-builder-theme-how-devin-hit-13b-in-2-years-cognition-ceo-scott-wu-on-agentic-ai",
+        "rss-2026-12-13-04-builder-theme-sam-altman-on-63-astra-can-create-complex-software-systems-discover-new-math-aut",
+        "rss-2026-12-13-05-builder-theme-thibault-sottiaux-on-if-you-have-fomo-and-feel-that-you-are-on-the-wrong-subscription-the"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-12": {
       "briefingIds": [
         "rss-2026-12-12"
