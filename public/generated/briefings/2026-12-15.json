@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-15",
+  "briefings": [
+    {
+      "id": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-15",
+      "filePath": "2026-12-15.md",
+      "summaryTopline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "insightIds": [
+        "rss-2026-12-15-01-shot-scraper-video-to-help-agents-make-videos-of-their-work-datasette-advent-day-13",
+        "rss-2026-12-15-02-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex",
+        "rss-2026-12-15-03-deepseek-v41-flash-1214-now-available-on-ai-gateway",
+        "rss-2026-12-15-04-vercel-agent-can-now-clean-up-vercel-flags",
+        "rss-2026-12-15-05-gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
+        "rss-2026-12-15-06-how-teams-across-mixi-build-software-with-codex",
+        "rss-2026-12-15-07-scaling-laws-for-rosetta-neurons-universality-superposition-and-specialization",
+        "rss-2026-12-15-08-bair-at-cdc-2026",
+        "rss-2026-12-15-09-builder-theme-claude-on-make-your-own-home-screen-widgets-with-claude-describe-what-you-want",
+        "rss-2026-12-15-10-builder-theme-ep-99-whats-next-for-ai-training-data-synthetic-data-rl-amp-owning-your-model",
+        "rss-2026-12-15-11-builder-theme-sam-altman-on-skydive-is-very-fast-and-when-it-works-well-you-feel-like-a-superhero"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-15-01-shot-scraper-video-to-help-agents-make-videos-of-their-work-datasette-advent-day-13",
+      "briefingId": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "publishedDate": "2026-12-13",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "summary": "Simon Willison 为 shot-scraper CLI 新增 video 命令，通过 YAML 描述对网页的操作序列并录制视频，格式专为 AI 智能体设计——智能体只需读取 --help 输出即可掌握语法。",
+      "take": "将操作序列抽象为智能体可直接生成的结构化 YAML，使录制演示视频成为可编程、可复用的 agentic 工作流环节。这提示我们：工具的人机可读接口（含自描述 --help）本身就是提升智能体自主性的关键设计。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-15-02-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex",
+      "briefingId": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "publishedDate": "2026-12-14",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI 构建 AI 责任保险层，通过 Decisions API 识别 agent 潜在违规行为，并利用 Codex 生成与验证修复方案。",
+      "take": "Agent 治理正从静态护栏转向运行时决策 API 加自动修复的闭环；将违规检测与代码生成串联，可作为构建可控 agent 的通用架构模式。",
+      "topics": [
+        "Coding Agents",
+        "Agents",
+        "Security"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-15-03-deepseek-v41-flash-1214-now-available-on-ai-gateway",
+      "briefingId": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
+      "publishedDate": "2026-12-14",
+      "title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
+      "summary": "Vercel AI Gateway 上线 DeepSeek V4.1 Flash 1214 更新版模型，支持单轮并发多工具调用，并在编码、计算机操作与多步 Agent 工作流上提升了端到端任务速度。",
+      "take": "新模型可直接接入 Claude Code、Codex、Cursor 等编码 Agent，通过并行工具调用缩短任务链延迟，适合多步自动化工作流。计算机操作能力仍需 Agent Harness、控制工具与权限配置配合，并非开箱即用。",
+      "topics": [
+        "Coding Agents",
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-15-04-vercel-agent-can-now-clean-up-vercel-flags",
+      "briefingId": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "publishedDate": "2026-12-14",
+      "title": "Vercel Agent can now clean up Vercel Flags",
+      "summary": "Vercel Agent 新增功能开关清理自动化，通过 `vercel flags stale` 识别陈旧 flag、`vercel flags cleanup --vercel-agent` 检查可移除性并自动创建删除 PR，或从控制台在 flag 单值生产运行 3 天后触发，全程不自动合并、不部署、不修改 Vercel 侧配置。",
+      "take": "这是 Agent 从代码生成向“可验证的维护性自动化”延伸的典型范式：Agent 只在可判定的安全边界内执行代码改造，并将最终决策权交回人工 PR 审核。对构建者而言，flag 生命周期管理正从人工清理变为基于使用状态的声明式检测与自动化 PR 流水线，降低了长期积累的 flag 债务。",
+      "topics": [
+        "Agents",
+        "Security"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-15-05-gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
+      "briefingId": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "publishedDate": "2026-12-13",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "OpenAI 的 GPT-6.3 Astra 在通用可用仅 48 小时后，被验证在 2D 动画与 3D 建模任务上具备突出能力，用户通过 ChatGPT iOS 的 Work 会话调用 Astra Ultra 即可由单一提示词直接生成带推理轨迹的动画视频。",
+      "take": "生成式模型正从文本/代码输出扩展到可直接交付 2D/3D 资产与动画的端到端管线；builder 应评估将这类模型接入内容生产与原型建模工作流，并重点关注其推理轨迹对生成过程的可控性。",
+      "topics": [
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-15-06-how-teams-across-mixi-build-software-with-codex",
+      "briefingId": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/business/customer-stories/mixi-codex",
+      "publishedDate": "2026-12-14",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI在多个团队中将Codex用于移动游戏测试与工具构建，一名无编程经验的员工约一周内完成机器人传感器对接试验。",
+      "take": "Codex正将自然语言到可运行系统的转化压缩至周级，非程序员可直接交付硬件与测试工作流；团队应把Codex接入测试、工具链与原型验证环节，而非仅用于代码补全。",
+      "topics": [
+        "Coding Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-15-07-scaling-laws-for-rosetta-neurons-universality-superposition-and-specialization",
+      "briefingId": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "The Berkeley Artificial Intelligence Research Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+      "publishedDate": "2026-12-14",
+      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "summary": "BAIR 研究通过识别跨模型复现的“罗塞塔神经元”，发现在语言与视觉模型中，普遍性 MLP 神经元数量随模型规模呈次线性幂律增长，并伴随“神经元极化效应”——罗塞塔神经元随规模增大而单语义性增强，与愈发多语义化的非罗塞塔群体分离，且用解析模型将该趋势归因于叠加（superposition）。",
+      "take": "这为模型可解释性与扩展规律提供了神经粒度的定量框架：随着模型放大，通用可复用神经元绝对数量增加但占比下降，意味着可解释性工作不能假设通用特征会随规模自动铺开。工程上可据此设计针对“极化”两类神经元的差异化监控与干预，将叠加假设转化为可验证的缩放预测指标。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-15-08-bair-at-cdc-2026",
+      "briefingId": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "The Berkeley Artificial Intelligence Research Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "publishedDate": "2026-12-14",
+      "title": "BAIR at CDC 2026",
+      "summary": "BAIR 在 IEEE CDC 2026 上呈现 30 篇论文，涵盖安全学习、预测控制、机器人与多智能体系统，反映控制理论与机器学习交叉领域的最新研究方向。",
+      "take": "控制理论与学习系统的融合正在成为具身智能与安全认证的核心方法论；做 agent/机器人系统的工程师应关注安全学习与预测控制的可组合架构，而非仅依赖端到端 RL。",
+      "topics": [
+        "Agents",
+        "Security",
+        "Learning Resource"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-15-09-builder-theme-claude-on-make-your-own-home-screen-widgets-with-claude-describe-what-you-want",
+      "briefingId": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Claude",
+      "sourceUrl": "https://x.com/claudeai/status/2132534213522149429",
+      "title": "Builder Theme: Claude on Make your own Home Screen widgets with Claude. Describe what you want...",
+      "summary": "Claude 推出 iOS/Android 公测功能，支持通过自然语言描述生成主屏小组件，并可连接已授权应用实现数据动态更新。",
+      "take": "自然语言直接生成原生 UI 组件，标志 AI 从对话助手向端侧应用生成器延伸；关键在于其接入了应用数据连接器，使生成的组件具备实时数据拉取能力，而非静态产物。",
+      "topics": [],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-15-10-builder-theme-ep-99-whats-next-for-ai-training-data-synthetic-data-rl-amp-owning-your-model",
+      "briefingId": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Unsupervised Learning",
+      "sourceUrl": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+      "title": "Builder Theme: Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
+      "summary": "播客讨论指出Ilya关于公网数据已耗尽、合成数据是突破数据墙关键的判断部分正确，但忽略了除公开互联网外仍有大量未开发数据源可获取。",
+      "take": "合成数据确为突破数据墙的重要手段，但构建者不应预设训练数据仅来自公开互联网，私有数据、专有语料与定向采集仍是可获取的高价值增量。数据战略应同时布局合成生成与自有数据资产沉淀，而非押注单一来源。",
+      "topics": [],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-15-11-builder-theme-sam-altman-on-skydive-is-very-fast-and-when-it-works-well-you-feel-like-a-superhero",
+      "briefingId": "rss-2026-12-15",
+      "date": "2026-12-15",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Sam Altman",
+      "sourceUrl": "https://x.com/sama/status/2132570430586376613",
+      "title": "Builder Theme: Sam Altman on Skydive is very fast and when it works well you feel like a superhero...",
+      "summary": "Sam Altman 在 X 上评价 OpenAI 内部工具 Skydive 速度极快且体验极佳，并以此指出当前技术仍有巨大提升空间。",
+      "take": "这暗示 OpenAI 正在开发高吞吐、低延迟的内部开发或推理工具链，速度与反馈闭环仍是 AI 工程体验的核心瓶颈；关注 Skydive 后续是否以 API 或产品形态对外开放。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}

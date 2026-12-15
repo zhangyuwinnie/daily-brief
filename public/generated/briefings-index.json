@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-15",
     "2026-12-13",
     "2026-12-12",
     "2026-12-11",
@@ -306,6 +307,28 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-15": {
+      "briefingIds": [
+        "rss-2026-12-15"
+      ],
+      "insightIds": [
+        "rss-2026-12-15-01-shot-scraper-video-to-help-agents-make-videos-of-their-work-datasette-advent-day-13",
+        "rss-2026-12-15-02-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex",
+        "rss-2026-12-15-03-deepseek-v41-flash-1214-now-available-on-ai-gateway",
+        "rss-2026-12-15-04-vercel-agent-can-now-clean-up-vercel-flags",
+        "rss-2026-12-15-05-gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
+        "rss-2026-12-15-06-how-teams-across-mixi-build-software-with-codex",
+        "rss-2026-12-15-07-scaling-laws-for-rosetta-neurons-universality-superposition-and-specialization",
+        "rss-2026-12-15-08-bair-at-cdc-2026",
+        "rss-2026-12-15-09-builder-theme-claude-on-make-your-own-home-screen-widgets-with-claude-describe-what-you-want",
+        "rss-2026-12-15-10-builder-theme-ep-99-whats-next-for-ai-training-data-synthetic-data-rl-amp-owning-your-model",
+        "rss-2026-12-15-11-builder-theme-sam-altman-on-skydive-is-very-fast-and-when-it-works-well-you-feel-like-a-superhero"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-13": {
       "briefingIds": [
         "rss-2026-12-13"
