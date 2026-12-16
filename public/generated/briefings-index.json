@@ -312,17 +312,21 @@
         "rss-2026-12-15"
       ],
       "insightIds": [
-        "rss-2026-12-15-01-shot-scraper-video-to-help-agents-make-videos-of-their-work-datasette-advent-day-13",
-        "rss-2026-12-15-02-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-codex",
-        "rss-2026-12-15-03-deepseek-v41-flash-1214-now-available-on-ai-gateway",
-        "rss-2026-12-15-04-vercel-agent-can-now-clean-up-vercel-flags",
-        "rss-2026-12-15-05-gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
-        "rss-2026-12-15-06-how-teams-across-mixi-build-software-with-codex",
-        "rss-2026-12-15-07-scaling-laws-for-rosetta-neurons-universality-superposition-and-specialization",
-        "rss-2026-12-15-08-bair-at-cdc-2026",
-        "rss-2026-12-15-09-builder-theme-claude-on-make-your-own-home-screen-widgets-with-claude-describe-what-you-want",
-        "rss-2026-12-15-10-builder-theme-ep-99-whats-next-for-ai-training-data-synthetic-data-rl-amp-owning-your-model",
-        "rss-2026-12-15-11-builder-theme-sam-altman-on-skydive-is-very-fast-and-when-it-works-well-you-feel-like-a-superhero"
+        "rss-2026-12-15-01-using-fly-sprites-as-a-sandboxed-code-execution-environment-for-datasette-agent-advent-day-15",
+        "rss-2026-12-15-02-the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-75-mb",
+        "rss-2026-12-15-03-workflow-sdk-adds-concurrency-controls",
+        "rss-2026-12-15-04-how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+        "rss-2026-12-15-05-how-meesho-lets-ai-clear-low-risk-pull-requests",
+        "rss-2026-12-15-06-vercel-agent-can-now-clean-up-vercel-flags",
+        "rss-2026-12-15-07-datasette-agent-sandbox-sprites-01a0",
+        "rss-2026-12-15-08-gemini-decision-2-a-frontier-decision-model",
+        "rss-2026-12-15-09-nvidia-kumo-labs-tabular-language-prediction-model-brings-tabular-in-context-learning-to-llms",
+        "rss-2026-12-15-10-ai-use-is-accelerating-so-is-the-gap-between-companies",
+        "rss-2026-12-15-11-bair-at-cdc-2026",
+        "rss-2026-12-15-12-scaling-laws-for-rosetta-neurons-universality-superposition-and-specialization",
+        "rss-2026-12-15-13-builder-theme-claude-on-make-your-own-home-screen-widgets-with-claude-describe-what-you-want",
+        "rss-2026-12-15-14-builder-theme-ep-99-whats-next-for-ai-training-data-synthetic-data-rl-amp-owning-your-model",
+        "rss-2026-12-15-15-builder-theme-sam-altman-on-skydive-is-very-fast-and-when-it-works-well-you-feel-like-a-superhero"
       ],
       "hasAudio": false,
       "sourceTypes": [
