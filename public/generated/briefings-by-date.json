@@ -58967,5 +58967,236 @@
         "isTopSignal": false
       }
     ]
+  },
+  "2026-12-16": {
+    "date": "2026-12-16",
+    "briefings": [
+      {
+        "id": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "title": "Daily Briefing: 2026-12-16",
+        "filePath": "2026-12-16.md",
+        "summaryTopline": "Making the web agent-native with WebMCP",
+        "insightIds": [
+          "rss-2026-12-16-01-making-the-web-agent-native-with-webmcp",
+          "rss-2026-12-16-02-harnessagent-v2-adds-durable-execution",
+          "rss-2026-12-16-03-datasette-agent-sandbox-01a0",
+          "rss-2026-12-16-04-pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live-duplex-1",
+          "rss-2026-12-16-05-how-deutsche-telekom-turns-conversation-into-connection",
+          "rss-2026-12-16-06-advancing-frontier-cyber-defense-with-gemini-titanium",
+          "rss-2026-12-16-07-dynamic-weird-machine-programming",
+          "rss-2026-12-16-08-quoting-sarah-drasner",
+          "rss-2026-12-16-09-builder-theme-how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest",
+          "rss-2026-12-16-10-builder-theme-thibault-sottiaux-on-skydive-gpt-63-astra-in-persistent-mode",
+          "rss-2026-12-16-11-builder-theme-sam-altman-on-come-for-the-math-updates-stay-for-dans-adjective-choices"
+        ]
+      }
+    ],
+    "insights": [
+      {
+        "id": "rss-2026-12-16-01-making-the-web-agent-native-with-webmcp",
+        "briefingId": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+        "publishedDate": "2026-12-15",
+        "title": "Making the web agent-native with WebMCP",
+        "summary": "Vercel与微软、谷歌工程师通过W3C提出WebMCP浏览器API，允许网页在标签页JS运行时中以带自然语言描述和JSON Schema的工具形式暴露功能，使Agent直接调用search、add_to_cart等能力而非模拟点击，目前Chrome与Edge已开放实验性origin trial。",
+        "take": "网页能力正从视觉交互层上移为显式工具接口，Agent调用将复用用户现有会话与应用状态，无需数据外泄，前端需开始为页面注册结构化工具定义。这实质是把MCP从服务端扩展到浏览器端，形成Agent原生Web的接入标准。",
+        "topics": [
+          "Agents",
+          "Retrieval",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-16-02-harnessagent-v2-adds-durable-execution",
+        "briefingId": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+        "publishedDate": "2026-12-16",
+        "title": "HarnessAgent v2 adds durable execution",
+        "summary": "Vercel发布AI SDK的HarnessAgent v2，通过传入durable World后端和稳定id实现持久化执行，支持崩溃恢复、瞬时错误重试及跨进程会话延续，并提供Claude Code、Codex等适配器与基于可配置ToolLoopAgent的AI SDK harness。",
+        "take": "Agent的持久化状态应作为独立于进程的外部后端（World）注入，会话控制通过prompt排队与steer指令跨进程协调，而非依赖内存态；这使长时运行与故障恢复成为可组合的基础能力，且应优先采用轻量World规范而非完整Workflow SDK以降低集成成本。",
+        "topics": [
+          "Coding Agents",
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-16-03-datasette-agent-sandbox-01a0",
+        "briefingId": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+        "publishedDate": "2026-12-15",
+        "title": "datasette-agent-sandbox 0.1a0",
+        "summary": "Simon Willison 发布 datasette-agent-sandbox 0.1a0，提供一个可复用的沙箱抽象层，目前由 datasette-agent-sandbox-sprites 作为首个实现来驱动。",
+        "take": "将沙箱能力抽离为独立抽象层，而非绑定单一后端，意味着 agent 执行环境可以像插件一样替换；构建自有 agent 工具链时应优先设计此类可插拔的隔离接口，而非直接耦合同一具体沙箱实现。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-16-04-pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live-duplex-1",
+        "briefingId": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Google DeepMind News",
+        "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "publishedDate": "2026-12-16",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "summary": "Google DeepMind 推出 Gemini Live 1 与 Gemini Live Duplex 1 两款实时对话模型，分别面向自然对话体验与双向全双工交互场景进行优化。",
+        "take": "实时语音交互正从单向流式响应转向全双工架构，模型需同时处理听与说两条并行通道，这将对延迟预算、打断检测与状态管理提出新的工程约束。",
+        "topics": [],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-16-05-how-deutsche-telekom-turns-conversation-into-connection",
+        "briefingId": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "OpenAI News",
+        "sourceUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "publishedDate": "2026-12-16",
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "summary": "德国电信利用OpenAI模型与Codex将实时AI翻译嵌入电话通话链路，实现跨语言语音的实时转译与连接。",
+        "take": "实时语音翻译正从独立应用转为通信基础设施的原生能力，Codex可用于加速此类低延迟推理管线的工程化落地；构建者应关注语音流式处理、延迟预算与模型调用的架构集成。",
+        "topics": [
+          "Coding Agents"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-16-06-advancing-frontier-cyber-defense-with-gemini-titanium",
+        "briefingId": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Google DeepMind News",
+        "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "publishedDate": "2026-12-16",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "summary": "Google DeepMind 发布 Gemini Titanium，将 Gemini 模型能力用于前沿网络防御场景，面向安全运营中的威胁检测与响应工作流。",
+        "take": "模型厂商正把通用推理模型直接嵌入安全运营闭环，威胁检测与响应从规则驱动转向模型驱动的 agentic 工作流。对构建者而言，关键信号是安全领域的高价值场景正在被模型原生产品化，需关注其 API 与工具链集成方式。",
+        "topics": [
+          "Agents",
+          "Security",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-16-07-dynamic-weird-machine-programming",
+        "briefingId": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "OpenAI News",
+        "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+        "publishedDate": "2026-12-15",
+        "title": "Dynamic Weird Machine Programming",
+        "summary": "OpenAI使用GPT-6 Cyber结合动态怪异机器编程（dynamic weird machine programming）对NGINX HTTP/2漏洞进行自动化评估，发现部分缺陷的可利用性可能高于此前认知。",
+        "take": "动态怪异机器编程为LLM驱动的漏洞挖掘提供了可编程抽象层，使模型能系统性搜索非常规状态机路径而非仅做静态模式匹配。这表明AI安全评估正从漏洞发现转向对可利用性（exploitability）的概率化建模，对防御方而言意味着传统风险评估假设需要重新校准。",
+        "topics": [
+          "Evals",
+          "Security"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-16-08-quoting-sarah-drasner",
+        "briefingId": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+        "publishedDate": "2026-12-14",
+        "title": "Quoting Sarah Drasner",
+        "summary": "Sarah Drasner指出，AI吸收了工具链与FFI绑定摩擦，降低了团队采用WASM的门槛，同时为AI智能体生成的代码创造了快速、便携沙箱的新需求。",
+        "take": "WASM的技术经济性已发生结构性变化：构建插件系统、边缘计算、多客户端共享逻辑或智能体代码沙箱时，值得重新评估。工具链摩擦被AI吸收后，小团队无需平台级投入即可利用WASM的隔离与可移植性。",
+        "topics": [
+          "Agents",
+          "Evals",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-16-09-builder-theme-how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest",
+        "briefingId": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Latent Space",
+        "sourceUrl": "https://www.youtube.com/@LatentSpacePod",
+        "title": "Builder Theme: How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+        "summary": "Manifest的Alex Shaw在Latent Space播客中指出，基于NeurIPS年度研究共识，Harbor已成为AI Agent评测的事实标准，并宣布其从内部基准工具正式转化为公司。",
+        "take": "评测框架正在从实验性脚本演变为独立的基础设施层，标准化Agent评测能力成为生态中的关键收敛点。构建者应评估将Harbor式评测管线纳入Agent开发闭环，以对齐行业基准并降低自研评测的重复成本。",
+        "topics": [
+          "Agents",
+          "Evals",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-16-10-builder-theme-thibault-sottiaux-on-skydive-gpt-63-astra-in-persistent-mode",
+        "briefingId": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Thibault Sottiaux",
+        "sourceUrl": "https://x.com/thsottiaux/status/2132943121143239029",
+        "title": "Builder Theme: Thibault Sottiaux on Skydive + GPT-6.3 Astra in persistent mode",
+        "summary": "Thibault Sottiaux展示了Skydive与GPT-6.3 Astra在持久模式（persistent mode）下的结合使用。",
+        "take": "持久模式意味着模型可跨会话维持状态与上下文，减少重复初始化开销，适合长周期代理任务；但源信息仅含标题与标签，具体架构细节与性能数据缺失，暂无法验证其工程价值。",
+        "topics": [
+          "Agents"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-16-11-builder-theme-sam-altman-on-come-for-the-math-updates-stay-for-dans-adjective-choices",
+        "briefingId": "rss-2026-12-16",
+        "date": "2026-12-16",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Sam Altman",
+        "sourceUrl": "https://x.com/sama/status/2132863679729144211",
+        "title": "Builder Theme: Sam Altman on Come for the math updates, stay for Dan's adjective choices",
+        "summary": "Sam Altman 在 X 上转发了一条关于数学能力更新的推文，内容仅为一句调侃 Dan 形容词选择的引语和链接，未包含具体技术细节。",
+        "take": "该帖无实质工程信息，仅表明 OpenAI 近期可能发布了与数学推理相关的模型更新，需追踪原推文链接以获取实际技术内容。",
+        "topics": [],
+        "entities": [],
+        "isTopSignal": false
+      }
+    ]
   }
 }

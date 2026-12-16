@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-16",
     "2026-12-15",
     "2026-12-13",
     "2026-12-12",
@@ -307,6 +308,28 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-16": {
+      "briefingIds": [
+        "rss-2026-12-16"
+      ],
+      "insightIds": [
+        "rss-2026-12-16-01-making-the-web-agent-native-with-webmcp",
+        "rss-2026-12-16-02-harnessagent-v2-adds-durable-execution",
+        "rss-2026-12-16-03-datasette-agent-sandbox-01a0",
+        "rss-2026-12-16-04-pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live-duplex-1",
+        "rss-2026-12-16-05-how-deutsche-telekom-turns-conversation-into-connection",
+        "rss-2026-12-16-06-advancing-frontier-cyber-defense-with-gemini-titanium",
+        "rss-2026-12-16-07-dynamic-weird-machine-programming",
+        "rss-2026-12-16-08-quoting-sarah-drasner",
+        "rss-2026-12-16-09-builder-theme-how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest",
+        "rss-2026-12-16-10-builder-theme-thibault-sottiaux-on-skydive-gpt-63-astra-in-persistent-mode",
+        "rss-2026-12-16-11-builder-theme-sam-altman-on-come-for-the-math-updates-stay-for-dans-adjective-choices"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-15": {
       "briefingIds": [
         "rss-2026-12-15"
