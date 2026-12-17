@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-17",
     "2026-12-16",
     "2026-12-15",
     "2026-12-13",
@@ -308,6 +309,27 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-17": {
+      "briefingIds": [
+        "rss-2026-12-17"
+      ],
+      "insightIds": [
+        "rss-2026-12-17-01-using-fly-sprites-as-a-sandboxed-code-execution-environment-for-datasette-agent-advent-day-15",
+        "rss-2026-12-17-02-agent-plugins-11-brings-portable-hooks-to-agents",
+        "rss-2026-12-17-03-datasette-agent-sandbox-sprites-01a0",
+        "rss-2026-12-17-04-deepseek-v41-flash-1214-is-now-available-in-token-pass",
+        "rss-2026-12-17-05-google-suspended-our-whole-gcp-project-on-a-suspected-gemini-terms-violation",
+        "rss-2026-12-17-06-nvidia-kumo-labs-tabular-language-prediction-model-brings-tabular-in-context-learning-to-llms",
+        "rss-2026-12-17-07-perfectted-is-making-ai-everyones-advantage",
+        "rss-2026-12-17-08-global-post-election-report",
+        "rss-2026-12-17-09-builder-theme-sam-altman-on",
+        "rss-2026-12-17-10-builder-theme-claude-on-claude-for-outlook-is-now-generally-available-joining-claude-for-exc"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-16": {
       "briefingIds": [
         "rss-2026-12-16"

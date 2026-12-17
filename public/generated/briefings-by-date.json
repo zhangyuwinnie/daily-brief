@@ -59198,5 +59198,211 @@
         "isTopSignal": false
       }
     ]
+  },
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "briefings": [
+      {
+        "id": "rss-2026-12-17",
+        "date": "2026-12-17",
+        "sourceType": "rss",
+        "title": "Daily Briefing: 2026-12-17",
+        "filePath": "2026-12-17.md",
+        "summaryTopline": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "insightIds": [
+          "rss-2026-12-17-01-using-fly-sprites-as-a-sandboxed-code-execution-environment-for-datasette-agent-advent-day-15",
+          "rss-2026-12-17-02-agent-plugins-11-brings-portable-hooks-to-agents",
+          "rss-2026-12-17-03-datasette-agent-sandbox-sprites-01a0",
+          "rss-2026-12-17-04-deepseek-v41-flash-1214-is-now-available-in-token-pass",
+          "rss-2026-12-17-05-google-suspended-our-whole-gcp-project-on-a-suspected-gemini-terms-violation",
+          "rss-2026-12-17-06-nvidia-kumo-labs-tabular-language-prediction-model-brings-tabular-in-context-learning-to-llms",
+          "rss-2026-12-17-07-perfectted-is-making-ai-everyones-advantage",
+          "rss-2026-12-17-08-global-post-election-report",
+          "rss-2026-12-17-09-builder-theme-sam-altman-on",
+          "rss-2026-12-17-10-builder-theme-claude-on-claude-for-outlook-is-now-generally-available-joining-claude-for-exc"
+        ]
+      }
+    ],
+    "insights": [
+      {
+        "id": "rss-2026-12-17-01-using-fly-sprites-as-a-sandboxed-code-execution-environment-for-datasette-agent-advent-day-15",
+        "briefingId": "rss-2026-12-17",
+        "date": "2026-12-17",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "publishedDate": "2026-12-15",
+        "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "summary": "Simon Willison 发布 datasette-agent-sandbox-sprites 插件，将 Fly.io Sprites 2.0 作为 Datasette Agent 的沙箱化代码执行后端，以支持无法用 SQL 表达的任意数据导入与清理操作，并作为其通用 datasette-agent-sandbox 抽象的首个实现。",
+        "take": "为 Agent 引入独立沙箱执行层，可将任意代码执行能力与 SQL 查询能力解耦，扩展数据管道处理边界；插件化后端抽象（sandbox abstraction）使不同沙箱供应商可热插拔替换，是 Agent 工具链解耦的可行架构模式。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-17-02-agent-plugins-11-brings-portable-hooks-to-agents",
+        "briefingId": "rss-2026-12-17",
+        "date": "2026-12-17",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+        "publishedDate": "2026-12-16",
+        "title": "Agent Plugins 1.1 brings portable hooks to agents",
+        "summary": "Vercel发布Agent Plugins 1.1，在统一插件包格式中新增可移植hooks（在agent工作流指定节点执行的可执行处理器），并与技能说明和MCP服务器配置打包，已在ChatGPT、Codex、GitHub Copilot、Google Antigravity、Grok Build和Kiro中得到支持。",
+        "take": "hooks本质上是将确定性校验与上下文注入嵌入agent生命周期，使团队能把编码规范、检查逻辑等约束以可移植插件形式跨客户端分发，而非依赖各客户端私有扩展。这标志着agent工具链从单向MCP工具调用向“技能+MCP+确定性钩子”的组合式可复用工程资产演进。",
+        "topics": [
+          "Coding Agents",
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-17-03-datasette-agent-sandbox-sprites-01a0",
+        "briefingId": "rss-2026-12-17",
+        "date": "2026-12-17",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+        "publishedDate": "2026-12-15",
+        "title": "datasette-agent-sandbox-sprites 0.1a0",
+        "summary": "Simon Willison发布datasette-agent-sandbox-sprites 0.1a0插件，使Datasette Agent的会话可通过Fly新推出的Sprites 2.0在沙箱中执行代码。",
+        "take": "将代理代码执行隔离为可插拔的沙箱后端，降低了在Datasette生态中安全运行模型生成代码的门槛。工程上值得关注的是沙箱生命周期管理与Fly Sprites 2.0的集成接口，这为本地与托管环境下构建可执行代理提供了可复用的架构模式。",
+        "topics": [
+          "Agents",
+          "Security"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-17-04-deepseek-v41-flash-1214-is-now-available-in-token-pass",
+        "briefingId": "rss-2026-12-17",
+        "date": "2026-12-17",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
+        "publishedDate": "2026-12-15",
+        "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
+        "summary": "Vercel 通过 AI Gateway 的 Token Pass 上架 DeepSeek V4.1 Flash 1214，该模型支持并行工具调用与 100 万 token 上下文窗口，现有 deepseek/deepseek-v4.1-flash 请求会自动切换到 1214 权重，无需修改配置。",
+        "take": "百万级上下文叠加并行工具调用，为长程编码 Agent 提供了在单次会话内加载整个代码库并并发执行多工具调用的能力；在 Vercel 体系中仅需切换模型标识即可替换权重，可当作零成本的基线升级来验证对 Agent 循环效率的实际增益。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-17-05-google-suspended-our-whole-gcp-project-on-a-suspected-gemini-terms-violation",
+        "briefingId": "rss-2026-12-17",
+        "date": "2026-12-17",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://canarics.com/blog/google-suspended-our-gcp-project",
+        "publishedDate": "2026-12-17",
+        "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+        "summary": "Hacker News 讨论显示，有开发者因被怀疑违反 Gemini 服务条款，导致整个 GCP 项目被 Google 直接暂停，评论区聚焦于账户级封禁与合规风险的工程影响。",
+        "take": "将生产工作负载与 Gemini API 调用绑定在同一 GCP 项目下会使单一合规判定波及全部基础设施，工程上应隔离 AI 调用到独立项目/账号并建立可迁移的降级路径，同时保留可审计的调用日志以应对误判申诉。",
+        "topics": [],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-17-06-nvidia-kumo-labs-tabular-language-prediction-model-brings-tabular-in-context-learning-to-llms",
+        "briefingId": "rss-2026-12-17",
+        "date": "2026-12-17",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Hugging Face - Blog",
+        "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "publishedDate": "2026-12-15",
+        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "summary": "NVIDIA 发布 Kumo-Labs 表格语言预测模型，通过将表格数据序列化为语言建模目标，使 LLM 具备表格上下文学习（in-context learning）能力，无需针对每张表重训练即可直接进行预测。",
+        "take": "表格数据正被纳入 LLM 的统一 token 化范式，模型可直接从上下文示例中推断列语义与预测分布，替代传统逐表特征工程流程。对构建者而言，这意味着表格预测任务的工具链可从模型训练转向上下文构造与提示设计。",
+        "topics": [
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-17-07-perfectted-is-making-ai-everyones-advantage",
+        "briefingId": "rss-2026-12-17",
+        "date": "2026-12-17",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "OpenAI News",
+        "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
+        "publishedDate": "2026-12-17",
+        "title": "PerfectTed is making AI everyone’s advantage",
+        "summary": "PerfectTed通过ChatGPT、Codex与OpenAI API将创意生成与工作流自动化整合进团队日常运营，实现抹茶品牌的全球化扩张。",
+        "take": "非技术团队可直接以对话式接口和代码生成工具作为自动化原语，将重复业务流程转化为可编排的AI工作流，无需自建复杂基础设施即可支撑规模化运营。",
+        "topics": [
+          "Coding Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-17-08-global-post-election-report",
+        "briefingId": "rss-2026-12-17",
+        "date": "2026-12-17",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "OpenAI News",
+        "sourceUrl": "https://openai.com/index/global-post-election-report",
+        "publishedDate": "2026-12-17",
+        "title": "Global post-election report",
+        "summary": "OpenAI发布全球选举后报告，复盘ChatGPT在2026年选举周期中如何帮助选民获取可靠信息，并说明其在抑制AI滥用与保护选举系统方面的具体措施。",
+        "take": "报告本身属合规与信任披露，工程信号有限；可关注OpenAI如何在模型层面对选举类查询做信息溯源、滥用检测与系统级防护，这类机制正逐步成为面向公众的AI产品的标准配置。",
+        "topics": [],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-17-09-builder-theme-sam-altman-on",
+        "briefingId": "rss-2026-12-17",
+        "date": "2026-12-17",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Sam Altman",
+        "sourceUrl": "https://x.com/sama/status/2133329653511401622",
+        "title": "Builder Theme: Sam Altman on",
+        "summary": "该推文仅包含两个短链接，未提供关于Sam Altman的具体内容或技术细节，无法提取有效工程信号。",
+        "take": "源材料信息不足，无法形成可操作的技术洞察；建议补充完整原文后再进行提取。",
+        "topics": [],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-17-10-builder-theme-claude-on-claude-for-outlook-is-now-generally-available-joining-claude-for-exc",
+        "briefingId": "rss-2026-12-17",
+        "date": "2026-12-17",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Claude",
+        "sourceUrl": "https://x.com/claudeai/status/2133249367868092649",
+        "title": "Builder Theme: Claude on Claude for Outlook is now generally available, joining Claude for Exc...",
+        "summary": "Anthropic将Claude for Outlook推向正式可用，使其与Excel、PowerPoint、Word一同覆盖全部付费计划，并在Word新增红线批注、在PowerPoint提升幻灯片构建速度。",
+        "take": "Claude已从单点聊天工具转为嵌入Office全链路的生产力Agent，覆盖邮件、文档、表格与演示四大高频工作流。对构建者而言，可关注其跨应用上下文贯通与文档批注、幻灯片生成等结构化输出能力，作为企业内Agent集成与自动化流程的参考基线。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      }
+    ]
   }
 }
