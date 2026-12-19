@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-19",
+  "briefings": [
+    {
+      "id": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-19",
+      "filePath": "2026-12-19.md",
+      "summaryTopline": "Run Android in Vercel Sandbox",
+      "insightIds": [
+        "rss-2026-12-19-01-run-android-in-vercel-sandbox",
+        "rss-2026-12-19-02-token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+        "rss-2026-12-19-03-quoting-hang-xu",
+        "rss-2026-12-19-04-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-research",
+        "rss-2026-12-19-05-how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work",
+        "rss-2026-12-19-06-anthropics-guardrails-against-open-science-will-rapidly-increase-ai-risk",
+        "rss-2026-12-19-07-gemini-helium",
+        "rss-2026-12-19-08-mathematical-proof-discovery-with-gemini",
+        "rss-2026-12-19-09-looped-transformers-qwen4-on-the-dgx-spark-and-the-open-weight-gap",
+        "rss-2026-12-19-10-former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+        "rss-2026-12-19-11-quoting-gilad-edelman",
+        "rss-2026-12-19-12-builder-theme-thibault-sottiaux-on-ok-fine-reset-landing-tomorrow-by-4pm-pst-merry-gpt-63-astra",
+        "rss-2026-12-19-13-builder-theme-claude-on-einder-is-boris-ackets-ongoing-series-about-the-pull-between-control"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-19-01-run-android-in-vercel-sandbox",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+      "publishedDate": "2026-12-18",
+      "title": "Run Android in Vercel Sandbox",
+      "summary": "Vercel Labs 发布公开镜像，使 Android 16 原生运行于 iad1 区域的 arm64 沙箱（无需模拟器），通过 screen-relay 将屏幕流式传输至浏览器并用 adb 支持终端级应用安装、点击滑动与截图自动化。",
+      "take": "Agent 可直接通过 adb 在云端无头 Android 实例中执行 UI 交互与状态验证，无需本地模拟器或设备农场，显著降低移动端端到端测试与 App 自动化工作流的基础设施成本。需注意 viewer 链接内含访问令牌，任何持有者均可控制设备，暴露即风险。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-19-02-token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "publishedDate": "2026-12-18",
+      "title": "Token Pass now starts at $5 for up to $100 in tokens",
+      "summary": "Vercel将AI Gateway的Token Pass订阅改为两档：5美元/月提供最高100美元模型用量但每5小时窗口限20%，20美元/月提供最高200美元用量且无时段限流，支持Cline、Command Code等编码Agent及AI SDK应用，并全程零数据保留。",
+      "take": "对编码Agent开发者，5美元档以极低固定成本换取20倍额度，但5小时时间窗限流意味着高并发长任务需评估窗口约束或升级Plus档；模型调用经由网关统一计费与零保留，降低了多Agent工具链的接入与合规成本。",
+      "topics": [
+        "Agents",
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-19-03-quoting-hang-xu",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "publishedDate": "2026-12-18",
+      "title": "Quoting Hang Xu",
+      "summary": "Hang Xu 指出，AI 设计工具改变了产品构建路径：不再从 MVP 逐步扩展，而是先广泛生成复杂功能，再由人主动缩减。",
+      "take": "工程重点应从“决定构建什么”转向“筛选并删除 AI 生成的功能”，把 AI 编程代理定位为并行产出候选方案，把设计者定位为去构建者与裁剪者；流程中需显式加入功能删减与范围收敛环节。",
+      "topics": [
+        "Coding Agents",
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-19-04-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-research",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedDate": "2026-12-18",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI发布研究，通过追踪Codex在实验设计环节所做的决策及研究人员识别这些决策的频率，量化人类对智能体主导AI研究的监督程度。",
+      "take": "智能体介入实验设计后，人类监督的盲区需要可测量的指标而非主观判断；开发者应在agentic工作流中内置决策日志与可追溯性机制，以便人类能区分并复核智能体的隐含决策。",
+      "topics": [
+        "Coding Agents",
+        "Agents",
+        "Retrieval",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-19-05-how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "publishedDate": "2026-12-18",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "财富管理公司Abundance Wealth Counselors将ChatGPT、Codex与dots组合成自动化工作流，用于处理文书、构建定制工具并在问题发生前进行检测。",
+      "take": "小型团队可将通用LLM用于文档处理、Codex用于生成定制工具、dots用于流程编排，形成低成本、端到端的自动化闭环。核心工程启示是：AI落地价值来自工具组合与流程重构，而非单一模型能力。",
+      "topics": [
+        "Coding Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-19-06-anthropics-guardrails-against-open-science-will-rapidly-increase-ai-risk",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Interconnects AI",
+      "sourceUrl": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "publishedDate": "2026-12-19",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "summary": "评论文章批评Anthropic对开放式AI研究设置防护栏，主张将知识集中于单一机构手中并不比分散在社区更安全，认为AI安全无法由单一主体独立解决。",
+      "take": "对构建者而言，安全能力的中心化管控会抬高开放研究与模型可复现性的门槛，增加生态对少数供应商的依赖。工程上应关注防护栏策略对开放权重、评测透明度和多方安全协作的具体限制，而非仅看其安全叙事。",
+      "topics": [
+        "Evals",
+        "Security"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-19-07-gemini-helium",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "publishedDate": "2026-12-18",
+      "title": "Gemini Helium",
+      "summary": "Google发布Gemini Helium模型，但提供的源材料仅包含Hacker News评论，缺乏具体技术细节与架构信息可供提取。",
+      "take": "源内容不足以支撑工程级分析，建议补充完整的技术博客正文后再行评估其模型架构与能力边界。",
+      "topics": [
+        "Evals"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-19-08-mathematical-proof-discovery-with-gemini",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "The latest research from Google",
+      "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "publishedDate": "2026-12-18",
+      "title": "Mathematical proof discovery with Gemini",
+      "summary": "Google Research 展示了利用 Gemini 模型进行数学证明自动发现的方法，通过将自然语言推理与形式化验证工具链结合，实现从猜想生成到机器可验证证明的闭环。",
+      "take": "核心工程信号在于 LLM 与形式化验证器（如 Lean）的耦合范式：模型负责搜索证明路径，验证器负责保证正确性，从而将概率性生成转化为可审计的确定性输出。这一架构可直接迁移至代码合成与形式化规约验证等场景，值得关注其工具调用与反馈循环的具体设计。",
+      "topics": [
+        "Retrieval",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-19-09-looped-transformers-qwen4-on-the-dgx-spark-and-the-open-weight-gap",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Ahead of AI",
+      "sourceUrl": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "publishedDate": "2026-12-19",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "summary": "Sebastian Raschka 的 2026 年 12 月 LLM 研究综述聚焦循环 Transformer 架构（通过权重共享与迭代计算扩展深度）、Qwen4 在 DGX Spark 上的本地推理部署，以及开源权重模型与闭源模型之间的能力差距。",
+      "take": "循环 Transformer 通过复用层权重实现深度扩展，为在不线性增加参数量的前提下提升推理能力提供了架构路径；Qwen4 在 DGX Spark 上的推理表明开源权重模型正向本地/边缘高性能计算场景迁移；开源与闭源模型性能差距的持续讨论提示选型需以任务基准实测为准，而非依赖发布标签。",
+      "topics": [
+        "Evals"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-19-10-former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "publishedDate": "2026-12-19",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "summary": "前OpenAI与Anthropic员工向NPR披露，两家公司在内部决策中将竞争领先置于安全承诺之上，涉及安全评估流程被压缩或绕过。",
+      "take": "安全对齐在商业压力下容易被降级为流程性环节，而非工程约束。构建者应将安全评估嵌入CI/CD等自动化门禁，而非依赖组织文化与人工审批。",
+      "topics": [
+        "Evals",
+        "Security"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-19-11-quoting-gilad-edelman",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "publishedDate": "2026-12-18",
+      "title": "Quoting Gilad Edelman",
+      "summary": "Gilad Edelman指出，AI生成的低成本投稿正在淹没文学期刊与出版社的筛选流程，导致坚持原创、投入真实情感成本的写作者失去发表机会，并侵蚀读者对编辑把关与机构品味的信任。",
+      "take": "当生成成本趋近于零时，依赖人工筛选的守门机制会首先失效；任何以稀缺性或人工背书为核心价值的内容平台，都需要引入可验证的生成来源或过程证明，否则筛选成本必然被逆向选择压垮。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-19-12-builder-theme-thibault-sottiaux-on-ok-fine-reset-landing-tomorrow-by-4pm-pst-merry-gpt-63-astra",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thibault Sottiaux",
+      "sourceUrl": "https://x.com/thsottiaux/status/2134162240869916889",
+      "title": "Builder Theme: Thibault Sottiaux on OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "summary": "OpenAI开发者关系负责人Thibault Sottiaux发布简短推文，暗示GPT-6.3 Astra将于太平洋时间明日16:00前完成重置上线，但推文未提供任何模型架构、能力或发布细节。",
+      "take": "该信息仅为平台事件的口头预告，缺乏可验证的技术规格、基准或API变更，对工程团队暂无直接可执行信号。建议仅将其视为时间节点提示，待官方发布说明与API文档更新后再做架构评估。",
+      "topics": [
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-19-13-builder-theme-claude-on-einder-is-boris-ackets-ongoing-series-about-the-pull-between-control",
+      "briefingId": "rss-2026-12-19",
+      "date": "2026-12-19",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Claude",
+      "sourceUrl": "https://x.com/claudeai/status/2133949120301912506",
+      "title": "Builder Theme: Claude on EINDER is Boris Acket’s ongoing series about the pull between control...",
+      "summary": "艺术家Boris Acket在其EINDER系列新作中，使用Claude Code构建3D织物运动仿真，以在实际悬挂前通过代码驱动的方式预演布料动态。",
+      "take": "Claude Code正从代码补全工具扩展为创意工程的可编程建模环境，使非软件工程师也能通过自然语言生成可运行的物理仿真来低成本验证动态设计；对builder而言，这意味着仿真验证可以从设计流程末端前移到构思阶段。",
+      "topics": [
+        "Coding Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}

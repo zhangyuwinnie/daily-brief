@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
@@ -310,6 +311,30 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-19": {
+      "briefingIds": [
+        "rss-2026-12-19"
+      ],
+      "insightIds": [
+        "rss-2026-12-19-01-run-android-in-vercel-sandbox",
+        "rss-2026-12-19-02-token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+        "rss-2026-12-19-03-quoting-hang-xu",
+        "rss-2026-12-19-04-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-research",
+        "rss-2026-12-19-05-how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work",
+        "rss-2026-12-19-06-anthropics-guardrails-against-open-science-will-rapidly-increase-ai-risk",
+        "rss-2026-12-19-07-gemini-helium",
+        "rss-2026-12-19-08-mathematical-proof-discovery-with-gemini",
+        "rss-2026-12-19-09-looped-transformers-qwen4-on-the-dgx-spark-and-the-open-weight-gap",
+        "rss-2026-12-19-10-former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+        "rss-2026-12-19-11-quoting-gilad-edelman",
+        "rss-2026-12-19-12-builder-theme-thibault-sottiaux-on-ok-fine-reset-landing-tomorrow-by-4pm-pst-merry-gpt-63-astra",
+        "rss-2026-12-19-13-builder-theme-claude-on-einder-is-boris-ackets-ongoing-series-about-the-pull-between-control"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-18": {
       "briefingIds": [
         "rss-2026-12-18"
