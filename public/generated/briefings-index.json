@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-20",
     "2026-12-19",
     "2026-12-18",
     "2026-12-17",
@@ -311,6 +312,23 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-20": {
+      "briefingIds": [
+        "rss-2026-12-20"
+      ],
+      "insightIds": [
+        "rss-2026-12-20-01-how-datasetteio-and-the-datasette-advent-calendar-are-built-on-top-of-datasette-advent-day-19",
+        "rss-2026-12-20-02-quoting-maciej-cegowski",
+        "rss-2026-12-20-03-muse-glimmer-15-now-available-on-ai-gateway",
+        "rss-2026-12-20-04-builder-theme-ep-100-the-state-of-compute-with-sail-ceo-neil-movva",
+        "rss-2026-12-20-05-builder-theme-thibault-sottiaux-on-back-to-100-what-will-you-do-this-weekend",
+        "rss-2026-12-20-06-builder-theme-sam-altman-on-the-rank-conjecture-of-birch-and-swinnerton-dyer-for-elliptic-curves"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-19": {
       "briefingIds": [
         "rss-2026-12-19"
