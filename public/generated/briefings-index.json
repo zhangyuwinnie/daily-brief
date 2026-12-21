@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-21",
     "2026-12-20",
     "2026-12-19",
     "2026-12-18",
@@ -312,6 +313,26 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-21": {
+      "briefingIds": [
+        "rss-2026-12-21"
+      ],
+      "insightIds": [
+        "rss-2026-12-21-01-introducing-openai-voyager",
+        "rss-2026-12-21-02-the-next-generation-of-game-development",
+        "rss-2026-12-21-03-datasette-files-datasette-advent-day-21",
+        "rss-2026-12-21-04-4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer",
+        "rss-2026-12-21-05-from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jetson-orin-nano",
+        "rss-2026-12-21-06-botid-checks-now-include-reason-categories",
+        "rss-2026-12-21-07-deepgram-now-available-on-ai-gateway",
+        "rss-2026-12-21-08-builder-theme-thariq-on-doing-full-recursive-self-improvement-today-hit-a-new-bench-press-pr",
+        "rss-2026-12-21-09-builder-theme-swyx-on-as-always-there-is-a-relevant-siliconhbo-clip"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-20": {
       "briefingIds": [
         "rss-2026-12-20"

@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-21",
+  "briefings": [
+    {
+      "id": "rss-2026-12-21",
+      "date": "2026-12-21",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-21",
+      "filePath": "2026-12-21.md",
+      "summaryTopline": "Introducing OpenAI Voyager",
+      "insightIds": [
+        "rss-2026-12-21-01-introducing-openai-voyager",
+        "rss-2026-12-21-02-the-next-generation-of-game-development",
+        "rss-2026-12-21-03-datasette-files-datasette-advent-day-21",
+        "rss-2026-12-21-04-4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer",
+        "rss-2026-12-21-05-from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jetson-orin-nano",
+        "rss-2026-12-21-06-botid-checks-now-include-reason-categories",
+        "rss-2026-12-21-07-deepgram-now-available-on-ai-gateway",
+        "rss-2026-12-21-08-builder-theme-thariq-on-doing-full-recursive-self-improvement-today-hit-a-new-bench-press-pr",
+        "rss-2026-12-21-09-builder-theme-swyx-on-as-always-there-is-a-relevant-siliconhbo-clip"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-21-01-introducing-openai-voyager",
+      "briefingId": "rss-2026-12-21",
+      "date": "2026-12-21",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/voyager",
+      "publishedDate": "2026-12-21",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI 推出 Voyager 计划，向企业和研究人员开放其下一代重大 AI 能力访问权限，用于解决长期难题和实现此前不可能的结果。",
+      "take": "该计划将前沿模型能力以项目制形式开放给外部机构，值得关注的是其准入门槛、模型版本与访问接口的开放程度，这将决定企业能否把下一代模型能力直接接入自有工作流与 Agent 系统。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-21-02-the-next-generation-of-game-development",
+      "briefingId": "rss-2026-12-21",
+      "date": "2026-12-21",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/next-generation-game-development",
+      "publishedDate": "2026-12-21",
+      "title": "The next generation of game development",
+      "summary": "OpenAI使用GPT-Ada在两周内完成两款游戏：与电影制作人合作改编《CRITTERZ》，并从零构建《Bite Size Town》。",
+      "take": "GPT-Ada已能承担完整游戏开发工作流中的实质编码与内容生成任务，将项目周期压缩至周级；开发者应重新评估原型验证与小规模游戏交付的人力配比，将模型作为并行生产单元而非辅助补全工具。",
+      "topics": [
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-21-03-datasette-files-datasette-advent-day-21",
+      "briefingId": "rss-2026-12-21",
+      "date": "2026-12-21",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "publishedDate": "2026-12-21",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "summary": "Datasette 发布 datasette-files 插件，支持将文件内容存储于 BLOB 表、文件系统或对象存储（如 datasette-files-s3），并可将文件附加到现有行或批量上传时为每个文件自动生成表行。",
+      "take": "该插件把非结构化文件资产纳入 Datasette 的 SQL 可查询数据模型，使文件元数据与行级数据可直接用 SQL 与 API 联合查询，为构建 RAG 检索管线提供了可插拔的统一存储后端（本地或 S3 对象存储）。",
+      "topics": [
+        "RAG",
+        "Retrieval"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-21-04-4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer",
+      "briefingId": "rss-2026-12-21",
+      "date": "2026-12-21",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "publishedDate": "2026-12-21",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "summary": "攻击者在 skills.sh 平台上传约4000个恶意 agent skill，向 Windows 用户投递 infostealer。",
+      "take": "agent skill 市场的无审核分发链路已成为新的供应链攻击面；构建者在加载第三方 skill 前需实施来源校验、签名验证与沙箱隔离。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-21-05-from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jetson-orin-nano",
+      "briefingId": "rss-2026-12-21",
+      "date": "2026-12-21",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hugging Face - Blog",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "publishedDate": "2026-12-21",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "NVIDIA 展示通过智能体（Agent）将自然语言提示转化为机器人控制指令，在 Isaac Sim 仿真与 Jetson Orin Nano 边缘设备上实现 Microduck 的端到端具身控制流程。",
+      "take": "该流程验证了“提示—规划—仿真—边缘部署”的智能体控制闭环，使开发者可在仿真环境中迭代策略后直接迁移到 Jetson 端侧执行，具身智能体的工程化路径从语言接口贯通到实体硬件。",
+      "topics": [
+        "Agents"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-21-06-botid-checks-now-include-reason-categories",
+      "briefingId": "rss-2026-12-21",
+      "date": "2026-12-21",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+      "publishedDate": "2026-12-21",
+      "title": "BotID checks now include reason categories",
+      "summary": "Vercel BotID 新增返回原因分类(ChallengeFailed、AutomationDetected、VerifiedBot)，SDK 通过 checkBotId() 返回的 classificationCategory 字段暴露，同时可在日志、防火墙面板和可观测性查询构建器中按类别过滤，需升级至 botid@1.5.17+。",
+      "take": "将阻断决策与归因分析解耦：用 isBot 做拦截、用 classificationCategory 做日志与调查，使 bot 判定从二元结果变为可观测的结构化信号。工程上应将该分类字段接入监控与 SIEM，用于区分误杀与真实自动化流量，避免用单次阻断结果直接做策略调整。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-21-07-deepgram-now-available-on-ai-gateway",
+      "briefingId": "rss-2026-12-21",
+      "date": "2026-12-21",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+      "publishedDate": "2026-12-21",
+      "title": "Deepgram now available on AI Gateway",
+      "summary": "Vercel 在 AI Gateway 上集成 Deepgram 的六款音频模型，覆盖录音转写、带内置轮次检测的实时流式转写、批量及流式语音合成，使语音智能体的监听-思考-播报闭环可通过单一 API Key 与统一可观测视图完成。",
+      "take": "语音智能体的核心工程价值在于将 STT、VAD/轮次检测、LLM 推理与 TTS 收敛到同一网关与计费/观测平面，消除多供应商凭证与仪表盘的拼接成本。Deepgram 的 Flux 模型内置轮次检测，可直接替代独立 VAD 组件，简化实时对话管线的架构复杂度。",
+      "topics": [
+        "Agents"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-21-08-builder-theme-thariq-on-doing-full-recursive-self-improvement-today-hit-a-new-bench-press-pr",
+      "briefingId": "rss-2026-12-21",
+      "date": "2026-12-21",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thariq",
+      "sourceUrl": "https://x.com/trq212/status/2134763663517200446",
+      "title": "Builder Theme: Thariq on doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "summary": "Thariq 宣称在当日完成了完整的递归自我改进（Recursive Self Improvement）并刷新卧推个人纪录，但未披露任何具体架构、方法或实现细节。",
+      "take": "该信息缺乏可验证的工程机制与技术路径，对开发者无实质性参考价值；若需评估递归自我改进的可行性，应等待具体的工具链、评测指标与可复现实现。",
+      "topics": [
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-21-09-builder-theme-swyx-on-as-always-there-is-a-relevant-siliconhbo-clip",
+      "briefingId": "rss-2026-12-21",
+      "date": "2026-12-21",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Swyx",
+      "sourceUrl": "https://x.com/swyx/status/2134563051043205382",
+      "title": "Builder Theme: Swyx on as always there is a relevant @SiliconHBO clip",
+      "summary": "Swyx在X上引用SiliconHBO的相关片段，未提供具体技术内容或工程信息。",
+      "take": "该推文无实质技术信号，仅为社交引用，不构成可供构建者参考的架构模式或工作流变化。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}
