@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-22",
     "2026-12-21",
     "2026-12-20",
     "2026-12-19",
@@ -313,6 +314,32 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-22": {
+      "briefingIds": [
+        "rss-2026-12-22"
+      ],
+      "insightIds": [
+        "rss-2026-12-22-01-bringing-real-time-security-oversight-to-ai-agents",
+        "rss-2026-12-22-02-what-if-your-data-analytics-agent-can-learn-in-between-requests",
+        "rss-2026-12-22-03-learning-continually-from-inference-compute",
+        "rss-2026-12-22-04-introducing-gpt62-cyber-and-cyber-critical-models-in-daybreak",
+        "rss-2026-12-22-05-claude-opus-56-and-claude-sonnet-56-now-available-on-ai-gateway",
+        "rss-2026-12-22-06-subq-savant-15-now-available-on-ai-gateway",
+        "rss-2026-12-22-07-claude-56-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you",
+        "rss-2026-12-22-08-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-63-astra",
+        "rss-2026-12-22-09-quoting-artificial-analysis",
+        "rss-2026-12-22-10-hardening-neural-networks-for-space",
+        "rss-2026-12-22-11-rattle-anthropics-new-language-70-from-open-source-under-6-net-new-code",
+        "rss-2026-12-22-12-is-it-still-worth-learning-to-code-in-the-age-of-ai",
+        "rss-2026-12-22-13-builder-theme-how-y-combinator-reinvented-itself-for-ai-jared-friedman-forward-deployed",
+        "rss-2026-12-22-14-builder-theme-sam-altman-on-a-very-very-capable-new-model-we-want-to-empower-people-to-drive-th",
+        "rss-2026-12-22-15-builder-theme-boris-cherny-on-were-giving-you-up-to-2x-usage-in-claude-code-til-jan-3-build-somet"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-21": {
       "briefingIds": [
         "rss-2026-12-21"

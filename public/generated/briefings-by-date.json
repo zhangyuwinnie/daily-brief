@@ -60252,5 +60252,320 @@
         "isTopSignal": false
       }
     ]
+  },
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "briefings": [
+      {
+        "id": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "title": "Daily Briefing: 2026-12-22",
+        "filePath": "2026-12-22.md",
+        "summaryTopline": "Bringing real-time security oversight to AI agents",
+        "insightIds": [
+          "rss-2026-12-22-01-bringing-real-time-security-oversight-to-ai-agents",
+          "rss-2026-12-22-02-what-if-your-data-analytics-agent-can-learn-in-between-requests",
+          "rss-2026-12-22-03-learning-continually-from-inference-compute",
+          "rss-2026-12-22-04-introducing-gpt62-cyber-and-cyber-critical-models-in-daybreak",
+          "rss-2026-12-22-05-claude-opus-56-and-claude-sonnet-56-now-available-on-ai-gateway",
+          "rss-2026-12-22-06-subq-savant-15-now-available-on-ai-gateway",
+          "rss-2026-12-22-07-claude-56-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you",
+          "rss-2026-12-22-08-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-63-astra",
+          "rss-2026-12-22-09-quoting-artificial-analysis",
+          "rss-2026-12-22-10-hardening-neural-networks-for-space",
+          "rss-2026-12-22-11-rattle-anthropics-new-language-70-from-open-source-under-6-net-new-code",
+          "rss-2026-12-22-12-is-it-still-worth-learning-to-code-in-the-age-of-ai",
+          "rss-2026-12-22-13-builder-theme-how-y-combinator-reinvented-itself-for-ai-jared-friedman-forward-deployed",
+          "rss-2026-12-22-14-builder-theme-sam-altman-on-a-very-very-capable-new-model-we-want-to-empower-people-to-drive-th",
+          "rss-2026-12-22-15-builder-theme-boris-cherny-on-were-giving-you-up-to-2x-usage-in-claude-code-til-jan-3-build-somet"
+        ]
+      }
+    ],
+    "insights": [
+      {
+        "id": "rss-2026-12-22-01-bringing-real-time-security-oversight-to-ai-agents",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Google DeepMind News",
+        "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "publishedDate": "2026-12-22",
+        "title": "Bringing real-time security oversight to AI agents",
+        "summary": "Google DeepMind 发布内置安全监督智能体的早期评估，通过在 AI 智能体执行链路中嵌入实时监控层，对智能体行为进行持续安全审查。",
+        "take": "安全监督从离线评估转向运行时内置，表明智能体架构正将护栏作为与推理并行的常驻组件而非事后过滤。构建者可借鉴该模式，将监督智能体作为独立执行通道接入工具调用与动作决策点。",
+        "topics": [
+          "Agents",
+          "Evals",
+          "Security",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-22-02-what-if-your-data-analytics-agent-can-learn-in-between-requests",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "The GitHub Blog",
+        "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+        "publishedDate": "2026-12-22",
+        "title": "What if your data analytics agent can learn in between requests?",
+        "summary": "GitHub 在其内部数据分析代理 QuBot 中引入请求间隙学习机制，向具备请求间自我改进能力的分析代理迈出第一步。",
+        "take": "关键工程范式在于将学习循环从请求内解耦，使代理能在交互间隙自主演化。这为构建无需人工介入即可持续优化的数据分析代理提供了可复用的架构方向。",
+        "topics": [
+          "Agents"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-22-03-learning-continually-from-inference-compute",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "The Berkeley Artificial Intelligence Research Blog",
+        "sourceUrl": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+        "publishedDate": "2026-12-21",
+        "title": "Learning Continually from Inference Compute",
+        "summary": "伯克利BAIR提出“种群服务”（population serving）新推理范式：对源模型θ_t注入高斯噪声生成N个扰动模型分别服务各自用户流量，按用户反馈评分后周期性合并更新为θ_{t+1}，使已部署模型能持续利用推理算力进行学习。",
+        "take": "该范式将推理算力从纯消耗转为在线学习信号，用扰动种群+流量评分+周期性模型合并构成免标注的持续学习闭环。工程上需关注多模型并行服务的调度开销与合并策略对模型稳定性的影响，为Agent与在线RL场景提供了部署后自演化的新路径。",
+        "topics": [
+          "Agents"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-22-04-introducing-gpt62-cyber-and-cyber-critical-models-in-daybreak",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "OpenAI News",
+        "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "publishedDate": "2026-12-21",
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "summary": "OpenAI发布GPT-6.2 Cyber专用网络安全模型，聚焦漏洞研究、二进制逆向工程，并通过Daybreak Red提供早期访问。",
+        "take": "安全领域开始出现面向逆向工程与漏洞挖掘的专用模型产品线，而非通用能力的附带延伸；开发者可经Daybreak Red尽早评估其在二进制分析工作流中的实际替代价值。",
+        "topics": [
+          "Evals",
+          "Security",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-22-05-claude-opus-56-and-claude-sonnet-56-now-available-on-ai-gateway",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+        "publishedDate": "2026-12-21",
+        "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
+        "summary": "Anthropic 的 Claude Opus 5.6 与 Sonnet 5.6 已在 Vercel AI Gateway 上线，保持与 5.5 版本相同的按 token 计价，并在首发时即支持 -batch 批处理接口；Opus 5.6 强化了复杂工程、文档密集型研究与多步分析能力，提升了事实核查精度以及视觉与空间推理表现，Sonnet 5.6 则针对编码、Agent 任务与高吞吐日常场景优化，成本仅为 Opus 5.6 的一半。",
+        "take": "从推理到批量调用均已具备生产级条件，Agent 编排可按任务复杂度在 Opus 与 Sonnet 间做成本-能力路由：深度研究、多步验证与前端视觉类任务交给 Opus 5.6，高并发文档审计与像素级 UI 修复交给 Sonnet 5.6。-batch 首发即支持意味着批处理成本可纳入流水线设计，而非事后补充。",
+        "topics": [
+          "Agents"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-22-06-subq-savant-15-now-available-on-ai-gateway",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+        "publishedDate": "2026-12-21",
+        "title": "SubQ Savant 1.5 now available on AI Gateway",
+        "summary": "Vercel 在 AI Gateway 上线 Subquadratic 的 SubQ Savant 1.5，该长上下文推理模型保持 4M token 上下文窗口与原有定价，提升了跨整仓代码编写与问答能力、工具调用可靠性、长程任务完成度并降低延迟，可通过 subquadratic/subq-savant-1.5 接入 Claude Code、Codex、Cursor 等编码代理。",
+        "take": "4M token 上下文加更稳定的工具调用，使代理可一次性载入整仓代码做长程推理，减少分块检索与上下文拼接的工程开销。通过统一网关以单一模型名接入多款编码代理，可作为长上下文编码代理的低成本替换基线进行横向评测。",
+        "topics": [
+          "Coding Agents",
+          "Agents",
+          "Evals",
+          "Retrieval",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-22-07-claude-56-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "publishedDate": "2026-12-21",
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "summary": "Anthropic发布Claude Sonnet 5.6与Opus 5.6，定价不变但能力显著提升，订阅用户享2倍用量额度与节日免费重置，同时宣布自下一代Opus起禁止用于LLM预训练研究，理由是模型正日益擅长发掘“算力倍增器”算法。",
+        "take": "能力升级本身是常规迭代，真正的工程信号是Anthropic对预训练研究场景的显式封锁——这意味着通过API做模型蒸馏或自训练流水线的合规边界被收紧。依赖前沿模型产出做预训练数据或架构搜索的团队需重新评估工具链与许可条款。",
+        "topics": [
+          "Evals",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-22-08-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-63-astra",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "OpenAI News",
+        "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+        "publishedDate": "2026-12-22",
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "summary": "OpenAI 为金融服务版 ChatGPT 集成 GPT-6.3 Astra，通过增强金融推理能力、改进金融搜索、新增公司筛选工具并扩展金融数据源来提升专业场景表现。",
+        "take": "垂直领域专用模型正从通用对话转向嵌入式工具链整合，开发者应关注将领域数据检索与结构化筛选能力直接编排进 Agent 工作流，而非依赖裸模型推理。",
+        "topics": [
+          "Agents",
+          "Retrieval",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-22-09-quoting-artificial-analysis",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+        "publishedDate": "2026-12-21",
+        "title": "Quoting Artificial Analysis",
+        "summary": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 以 65 分登顶 Artificial Analysis 智能指数，较前榜首 Fable 5.2 提升 3 分、较 Opus 5.5 提升 10 分，且每任务成本不足 Fable 5.2 的一半。",
+        "take": "推理强度与性能呈单调正相关：Opus 5.6 低档位（59 分）已超过 Opus 5.5 满档（55 分），意味着低延迟、低成本配置即可替代上一代顶配。单位任务成本减半叠加全档位性能抬升，Agent 工作流的经济性边界被显著下推。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-22-10-hardening-neural-networks-for-space",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "The Berkeley Artificial Intelligence Research Blog",
+        "sourceUrl": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+        "publishedDate": "2026-12-21",
+        "title": "Hardening Neural Networks for Space",
+        "summary": "BAIR提出Projection Healing运行时防御机制，通过在推理阶段检测由高能粒子导致的比特翻转并直接修复权重与激活值，无需保存网络额外副本，在商用硬件上将量化神经网络抗辐射存活率提升约2倍。",
+        "take": "在极端辐射环境中，模型权重存储面临静默比特翻转风险，该方案表明推理时利用投影/冗余约束原位修复损伤可替代硬件级冗余副本，为星载、粒子探测器等受限平台部署深度学习提供了低成本容错范式。",
+        "topics": [
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-22-11-rattle-anthropics-new-language-70-from-open-source-under-6-net-new-code",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://www.garygitton.com/notes/rattle-lineage-audit",
+        "publishedDate": "2026-12-21",
+        "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+        "summary": "社区对Anthropic新语言Rattle进行谱系审计，指出其约70%代码源自开源项目、净新增代码不足6%，引发对AI生成代码来源与许可合规性的讨论。",
+        "take": "AI生成或重构代码的开源谱系审计正成为新的工程合规环节；构建者需在工具链中引入代码来源追踪与许可证溯源，而非仅关注生成速度。",
+        "topics": [
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-22-12-is-it-still-worth-learning-to-code-in-the-age-of-ai",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Ahead of AI",
+        "sourceUrl": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+        "publishedDate": "2026-12-21",
+        "title": "Is It Still Worth Learning to Code in the Age of AI?",
+        "summary": "Sebastian Raschka在其著作《Build a Reasoning Model (From Scratch)》读书会上被读者追问：AI时代是否仍值得学习编程，文章围绕这一核心议题展开讨论。",
+        "take": "文章讨论的是学习编程在AI时代的价值定位，核心工程含义在于：随着AI推理模型能力提升，编程技能的重心正从语法实现转向问题建模与系统设计。对开发者而言，关键不是停止学习编码，而是将能力锚定在可验证的推理、架构决策与工具链编排上。",
+        "topics": [
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-22-13-builder-theme-how-y-combinator-reinvented-itself-for-ai-jared-friedman-forward-deployed",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Latent Space",
+        "sourceUrl": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+        "title": "Builder Theme: How Y Combinator Reinvented Itself for AI — Jared Friedman - Forward Deployed",
+        "summary": "Y Combinator合伙人Jared Friedman披露，AI辅助开发使YC内部九个月内代码产出突破四百万行（超过此前二十年总和），且本批次两家公司正研发基于培养皿生物神经元的计算系统，同时常规出现三个月内ARR从零到两百万美元的公司。",
+        "take": "AI将软件交付周期压缩至YC批次级别，代码吞吐量已不再是稀缺资源；工程重心应转向验证速度、分发能力与智能体自主经济身份的基础设施建设。",
+        "topics": [
+          "Agents"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-22-14-builder-theme-sam-altman-on-a-very-very-capable-new-model-we-want-to-empower-people-to-drive-th",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Sam Altman",
+        "sourceUrl": "https://x.com/sama/status/2135018874408239401",
+        "title": "Builder Theme: Sam Altman on A very, very capable new model. We want to empower people to drive th...",
+        "summary": "Sam Altman宣布推出一个能力极强的新前沿模型，并将其定位为面向科研发现与各类发明的赋能工具，计划通过该项目的学习反馈快速且安全地迭代全体用户可用的模型。",
+        "take": "该表态暗示OpenAI正将最强模型先用于特定高价值科研/发明场景以采集反馈，而非直接全量开放；开发者应关注此类“先定向高能力部署、后安全扩散”的发布范式对API能力层级与访问节奏的影响。",
+        "topics": [
+          "Security",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-22-15-builder-theme-boris-cherny-on-were-giving-you-up-to-2x-usage-in-claude-code-til-jan-3-build-somet",
+        "briefingId": "rss-2026-12-22",
+        "date": "2026-12-22",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Boris Cherny",
+        "sourceUrl": "https://x.com/bcherny/status/2135104183485501802",
+        "title": "Builder Theme: Boris Cherny on We’re giving you up to 2x usage in Claude Code til Jan 3. Build somet...",
+        "summary": "Anthropic 的 Boris Cherny 宣布 Claude Code 在 1 月 3 日前提供最高 2 倍用量额度，鼓励开发者在假期使用 Opus 5.6 和 Sonnet 5.6 构建项目。",
+        "take": "用量翻倍实质降低了长时编码智能体任务的单位成本，适合在这段时间测试多轮迭代、长上下文重构及 Agent 工作流等高消耗场景；属于临时额度红利，非架构或能力变更。",
+        "topics": [
+          "Coding Agents",
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      }
+    ]
   }
 }
