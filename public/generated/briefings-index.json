@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-23",
     "2026-12-22",
     "2026-12-21",
     "2026-12-20",
@@ -314,6 +315,28 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-23": {
+      "briefingIds": [
+        "rss-2026-12-23"
+      ],
+      "insightIds": [
+        "rss-2026-12-23-01-claude-56-kills-guaranteed-json-outputs-and-bills-you-when-it-fails",
+        "rss-2026-12-23-02-batch-processing-now-available-in-beta-on-ai-gateway",
+        "rss-2026-12-23-03-updates-to-vercel-agent-investigations-in-observability-plus",
+        "rss-2026-12-23-04-llm-anthropic-032",
+        "rss-2026-12-23-05-datasette-files-datasette-advent-day-21",
+        "rss-2026-12-23-06-an-update-on-openais-approach-to-safety-cases",
+        "rss-2026-12-23-07-inference-engineering-for-decision-models",
+        "rss-2026-12-23-08-opening-an-openai-office-in-canada",
+        "rss-2026-12-23-09-builder-theme-a-conversation-with-jensen-huang-rebuilding-trust-through-action",
+        "rss-2026-12-23-10-builder-theme-thibault-sottiaux-on-imagine-not-having-tried-63-astra-yet",
+        "rss-2026-12-23-11-builder-theme-garry-tan-on-i-used-to-cringe-at-code-i-wrote-10-years-ago-now-i-give-a-new-ai-mo"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-22": {
       "briefingIds": [
         "rss-2026-12-22"

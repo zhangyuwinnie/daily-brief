@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-23",
+  "briefings": [
+    {
+      "id": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-23",
+      "filePath": "2026-12-23.md",
+      "summaryTopline": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "insightIds": [
+        "rss-2026-12-23-01-claude-56-kills-guaranteed-json-outputs-and-bills-you-when-it-fails",
+        "rss-2026-12-23-02-batch-processing-now-available-in-beta-on-ai-gateway",
+        "rss-2026-12-23-03-updates-to-vercel-agent-investigations-in-observability-plus",
+        "rss-2026-12-23-04-llm-anthropic-032",
+        "rss-2026-12-23-05-datasette-files-datasette-advent-day-21",
+        "rss-2026-12-23-06-an-update-on-openais-approach-to-safety-cases",
+        "rss-2026-12-23-07-inference-engineering-for-decision-models",
+        "rss-2026-12-23-08-opening-an-openai-office-in-canada",
+        "rss-2026-12-23-09-builder-theme-a-conversation-with-jensen-huang-rebuilding-trust-through-action",
+        "rss-2026-12-23-10-builder-theme-thibault-sottiaux-on-imagine-not-having-tried-63-astra-yet",
+        "rss-2026-12-23-11-builder-theme-garry-tan-on-i-used-to-cringe-at-code-i-wrote-10-years-ago-now-i-give-a-new-ai-mo"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-23-01-claude-56-kills-guaranteed-json-outputs-and-bills-you-when-it-fails",
+      "briefingId": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "publishedDate": "2026-12-22",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "summary": "Anthropic 的 Claude 5.6 取消了此前承诺的 JSON 结构化输出保证，失败时仍向用户计费，社区评论集中讨论这一可靠性退化与计费争议。",
+      "take": "依赖保证式 JSON 输出的生产管线将失去原语级契约保障，需在客户端加入结构校验、重试与降级逻辑；同时成本模型须按“失败调用同样计费”重新评估，把解析失败率纳入预算与SLA 测算。",
+      "topics": [
+        "Evals"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-23-02-batch-processing-now-available-in-beta-on-ai-gateway",
+      "briefingId": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "publishedDate": "2026-12-22",
+      "title": "Batch processing now available in beta on AI Gateway",
+      "summary": "Vercel AI Gateway 推出批处理测试版，将异步文本生成任务（如评估、分类、批量抽取）直接流式转发至 OpenAI/Anthropic 原生批处理 API，不存储任何请求或响应负载，并复用统一的 API Key 预算与 BYOK 计费体系。",
+      "take": "客户端只需修改 baseURL 即可将现有 OpenAI Batch 或 Anthropic Message Batches 代码接入，或用 AI SDK 统一多模型批次管线并通过 webhook 回调，省去逐家实现异步协议的成本。零负载落盘的设计使批处理在享受厂商折扣价与零加价路由的同时，不引入额外的数据驻留与合规风险。",
+      "topics": [
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-23-03-updates-to-vercel-agent-investigations-in-observability-plus",
+      "briefingId": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "publishedDate": "2026-12-22",
+      "title": "Updates to Vercel Agent Investigations in Observability Plus",
+      "summary": "Vercel 调整 Observability Plus 的计费结构：2025年12月22日及之后创建的新团队不再包含每计费周期10次 Vercel Agent Investigations 免费额度，从首次调查起即按标准 Agent 价格计费，存量团队保留原有额度与定价。",
+      "take": "依赖自动异常调查的团队需重新核算 Agent 调用成本，尤其是默认对 High 及以上告警自动触发调查的机制会直接产生费用。建议在 Agent 设置中按项目和告警级别精确限定触发范围，或关闭 Investigate Anomalies 改为手动触发以控制开销。",
+      "topics": [
+        "Agents"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-23-04-llm-anthropic-032",
+      "briefingId": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "publishedDate": "2026-12-22",
+      "title": "llm-anthropic 0.32",
+      "summary": "Simon Willison 发布 llm-anthropic 0.32 插件更新，新增对 claude-opus-5.6 与 claude-sonnet-5.6 模型的接入支持。",
+      "take": "插件化模型接入使得新模型发布后可在 CLI 工具链中即时切换调用，无需改动上层逻辑；构建者应保持模型 ID 可配置，以低成本跟进迭代。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-23-05-datasette-files-datasette-advent-day-21",
+      "briefingId": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "publishedDate": "2026-12-21",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "summary": "Datasette 发布 datasette-files 插件，为 Datasette 增加文件存储与管理能力，文件内容可存入 BLOB 表、文件系统或经 datasette-files-s3 等插件写入对象存储，并支持附加到已有行或按上传批次自动建行。",
+      "take": "将二进制文件与结构化元数据统一纳入 SQLite 体系，使 RAG 与数据检索管线可直接复用 Datasette 现有的查询、权限与生态工具；存储后端通过插件解耦，便于在生产环境切换对象存储。",
+      "topics": [
+        "RAG",
+        "Retrieval",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-23-06-an-update-on-openais-approach-to-safety-cases",
+      "briefingId": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
+      "publishedDate": "2026-12-22",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI发布安全案例方法论更新，说明如何通过评估对齐性、遏制能力与监控机制三项指标，作为启动或暂停模型训练运行的技术决策依据。",
+      "take": "安全评估正从发布后的合规审查前移为训练流程中的工程化门禁，对齐、遏制与监控可量化指标将直接决定训练run的启停。构建者需将此类前置安全判据纳入训练管线设计，而非事后补救。",
+      "topics": [
+        "Evals",
+        "Security"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-23-07-inference-engineering-for-decision-models",
+      "briefingId": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "publishedDate": "2026-12-23",
+      "title": "Inference Engineering for Decision Models",
+      "summary": "Baseten 发布关于决策模型推理工程的技术文章，讨论将推理工程从生成式模型扩展到决策类模型的架构与优化方法。",
+      "take": "决策模型的推理优化与生成模型存在本质差异，工程重心应放在约束满足、延迟敏感性与结果可验证性上，而非吞吐量堆叠。",
+      "topics": [],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-23-08-opening-an-openai-office-in-canada",
+      "briefingId": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "OpenAI News",
+      "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "publishedDate": "2026-12-22",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI宣布在多伦多设立办公室并本地招聘，加拿大企业将AI用于库存管理和财务文档审查等实际业务场景。",
+      "take": "该公告缺乏具体技术架构或产品能力变更信息，对开发者工具链和Agent能力无实质工程信号；属于企业扩张与市场落地新闻，可直接过滤。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-23-09-builder-theme-a-conversation-with-jensen-huang-rebuilding-trust-through-action",
+      "briefingId": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "No Priors",
+      "sourceUrl": "https://www.youtube.com/@NoPriorsPodcast",
+      "title": "Builder Theme: A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "summary": "在No Priors播客中，NVIDIA CEO黄仁勋与Gavin Baker讨论了芯片、模型和整个AI技术栈对美国国家安全的重要性，以及公司重建信任的过程。",
+      "take": "该对话聚焦于黄仁勋的个人反思与信任重建，未提供具体技术架构或工程细节，对AI构建者的直接工程信号有限。",
+      "topics": [
+        "Security"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-23-10-builder-theme-thibault-sottiaux-on-imagine-not-having-tried-63-astra-yet",
+      "briefingId": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thibault Sottiaux",
+      "sourceUrl": "https://x.com/thsottiaux/status/2135597714704670741",
+      "title": "Builder Theme: Thibault Sottiaux on Imagine not having tried 6.3 Astra yet",
+      "summary": "Thibault Sottiaux 在 X 上以极简推文提示尚未试用 6.3 Astra 的开发者，未披露任何架构、方法或能力细节。",
+      "take": "该内容不含可提取的工程信号，属于纯社交性提示；如关注 6.3 Astra，需等待官方发布说明或可验证的基准与 API 变更记录，不应据此推断任何新范式。",
+      "topics": [
+        "Evals"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-23-11-builder-theme-garry-tan-on-i-used-to-cringe-at-code-i-wrote-10-years-ago-now-i-give-a-new-ai-mo",
+      "briefingId": "rss-2026-12-23",
+      "date": "2026-12-23",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Garry Tan",
+      "sourceUrl": "https://x.com/garrytan/status/2135385866281607333",
+      "title": "Builder Theme: Garry Tan on I used to cringe at code I wrote 10 years ago. Now I give a new AI mo...",
+      "summary": "Garry Tan指出，新一代AI模型能够审查并发现自己三个月前参与编写的代码中的大量缺陷，暴露出AI辅助代码的快速迭代与质量衰减周期正在显著缩短。",
+      "take": "随着模型能力快速跃升，AI生成的代码存在明显的“时间戳贬值”：当下由最强模型产出的代码，数月后可能被同源模型判定为低质量。工程师需将模型升级作为常规重构触发器，而非将任何AI生成代码视为长期资产。",
+      "topics": [],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}
