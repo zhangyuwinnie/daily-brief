@@ -60999,5 +60999,154 @@
         "isTopSignal": false
       }
     ]
+  },
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "briefings": [
+      {
+        "id": "rss-2026-12-25",
+        "date": "2026-12-25",
+        "sourceType": "rss",
+        "title": "Daily Briefing: 2026-12-25",
+        "filePath": "2026-12-25.md",
+        "summaryTopline": "Pelican brass band Christmas carols",
+        "insightIds": [
+          "rss-2026-12-25-01-pelican-brass-band-christmas-carols",
+          "rss-2026-12-25-02-how-i-build-and-release-datasette-plugins-datasette-advent-day-25",
+          "rss-2026-12-25-03-claude-opus-56-writes-a-synthwave-demo-for-threejs-c64-286-and-atari-ste",
+          "rss-2026-12-25-04-glm-54-from-zai-is-now-available-on-vercel-token-pass",
+          "rss-2026-12-25-05-monitor-delivery-health-for-vercel-drains",
+          "rss-2026-12-25-06-builder-theme-sam-altman-on-whoa",
+          "rss-2026-12-25-07-builder-theme-alex-albert-on-pro-tip-add-this-line-to-your-prompt-to-make-the-explainer-videos-op"
+        ]
+      }
+    ],
+    "insights": [
+      {
+        "id": "rss-2026-12-25-01-pelican-brass-band-christmas-carols",
+        "briefingId": "rss-2026-12-25",
+        "date": "2026-12-25",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+        "publishedDate": "2026-12-25",
+        "title": "Pelican brass band Christmas carols",
+        "summary": "Simon Willison使用Claude Opus 5.6生成了一段鹈鹕铜管乐队演奏圣诞颂歌的动画场景，观众为吃棒棒糖的港海豹，礼盒后方还藏有一只天后鹈鹕。",
+        "take": "该案例展示了前沿大模型（Claude Opus 5.6）在单次提示下直接产出带细节叙事、多角色动画场景的生成能力，可作为衡量模型复杂创意编码与视觉生成水平的实用基准。",
+        "topics": [
+          "Evals"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-25-02-how-i-build-and-release-datasette-plugins-datasette-advent-day-25",
+        "briefingId": "rss-2026-12-25",
+        "date": "2026-12-25",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+        "publishedDate": "2026-12-25",
+        "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+        "summary": "Simon Willison 展示了使用 datasette-plugin cookiecutter 模板、GitHub Actions 与 Claude Code 辅助，从零开发并发布 datasette-sparklines 插件的完整工作流。",
+        "take": "将 cookiecutter 脚手架、CI 自动发布与 AI 编码助手组合成端到端流水线，可显著压缩插件开发与分发周期。关键是先把模板和自动化管道固化，再让 AI 聚焦具体功能实现。",
+        "topics": [
+          "Coding Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-25-03-claude-opus-56-writes-a-synthwave-demo-for-threejs-c64-286-and-atari-ste",
+        "briefingId": "rss-2026-12-25",
+        "date": "2026-12-25",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+        "publishedDate": "2026-12-25",
+        "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+        "summary": "Claude Opus 5.6 为 three.js、C64、286 和 Atari STE 四个差异极大的目标平台生成了 synthwave 演示程序，展示了模型在跨架构底层编码上的泛化能力。",
+        "take": "跨平台演示生成验证了 LLM 能直接处理从现代 WebGL 到 8/16 位复古硬件的寄存器级与内存受限编程，而非仅限高层抽象语言。这意味着一类新的工作流成为可能：用单一提示驱动针对多代硬件栈的差异化代码产出，但需实际运行验证其正确性。",
+        "topics": [
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-25-04-glm-54-from-zai-is-now-available-on-vercel-token-pass",
+        "briefingId": "rss-2026-12-25",
+        "date": "2026-12-25",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+        "publishedDate": "2026-12-24",
+        "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+        "summary": "Z.ai 的旗舰编码与智能体模型 GLM 5.4（基于 Loop Transformer 架构，支持 1M 上下文、128K 输出、工具调用、结构化输出与上下文缓存，并提供低/高/最高三档始终开启的推理强度）现已通过 Vercel AI Gateway 的 Token Pass 提供，Token Pass 计划以每团队每月 5 美元包含 75 美元 GLM 5.4 额度（按 5 小时窗口限速、上限为月额度的 20%），Plus 计划以 20 美元包含 150 美元额度。",
+        "take": "厂商旗舰编码模型正被封装进按额度计费的网关订阅（Token Pass），开发者可通过统一的 AI Gateway 接口按模型路径（zai/glm-5.4）直接调用，无需自行对接厂商 API。工程上需要关注其 5 小时窗口限速与 20% 月度配额上限对长时编码智能体任务的约束，并利用上下文缓存与可调推理强度（low/high/max）做成本与质量的显式权衡。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-25-05-monitor-delivery-health-for-vercel-drains",
+        "briefingId": "rss-2026-12-25",
+        "date": "2026-12-25",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+        "publishedDate": "2026-12-24",
+        "title": "Monitor delivery health for Vercel Drains",
+        "summary": "Vercel为Drains新增实时投递健康监控：控制台提供各Drain的配置、变更历史及近7天投递量与失败率图表，CLI通过 `vercel drains list` 与 `vercel metrics vercel.drain_delivery` 暴露同一数据源，Pro/Enterprise团队无需Observability Plus即可使用。",
+        "take": "可观测性数据正通过CLI与指标接口直接暴露给Agent，Agent可在无人工介入下自主查询并分析投递失败率与流量趋势。对构建者而言，这标志着运维监控从人读仪表盘转向Agent可编程消费的数据源。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-25-06-builder-theme-sam-altman-on-whoa",
+        "briefingId": "rss-2026-12-25",
+        "date": "2026-12-25",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Sam Altman",
+        "sourceUrl": "https://x.com/sama/status/2136163636779642958",
+        "title": "Builder Theme: Sam Altman on Whoa",
+        "summary": "Sam Altman 在 X 上仅发布了一句“Whoa”并附带一张图片，未提供任何技术细节或可验证信息。",
+        "take": "该内容无任何工程信号，属于纯噪声，不应纳入构建者情报流。建议直接忽略此类无技术载荷的单字推文。",
+        "topics": [],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-25-07-builder-theme-alex-albert-on-pro-tip-add-this-line-to-your-prompt-to-make-the-explainer-videos-op",
+        "briefingId": "rss-2026-12-25",
+        "date": "2026-12-25",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Alex Albert",
+        "sourceUrl": "https://x.com/alexalbert__/status/2136114693060313461",
+        "title": "Builder Theme: Alex Albert on Pro tip: add this line to your prompt to make the explainer videos Op...",
+        "summary": "Alex Albert提出通过向提示词中加入明确约束观看者无上下文且仅观看一次、限制2-3个观点并以对话方式解释的指令，显著提升Claude Opus 5.6生成的讲解视频质量。",
+        "take": "为模型显式注入受众心理模型（theory of mind）约束，比调整视频生成参数更有效；提示工程正从描述任务转向约束受众认知状态与信息密度，可直接复用于多模态生成与agent输出场景。",
+        "topics": [
+          "Agents"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      }
+    ]
   }
 }

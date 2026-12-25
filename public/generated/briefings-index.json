@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
@@ -316,6 +317,24 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-25": {
+      "briefingIds": [
+        "rss-2026-12-25"
+      ],
+      "insightIds": [
+        "rss-2026-12-25-01-pelican-brass-band-christmas-carols",
+        "rss-2026-12-25-02-how-i-build-and-release-datasette-plugins-datasette-advent-day-25",
+        "rss-2026-12-25-03-claude-opus-56-writes-a-synthwave-demo-for-threejs-c64-286-and-atari-ste",
+        "rss-2026-12-25-04-glm-54-from-zai-is-now-available-on-vercel-token-pass",
+        "rss-2026-12-25-05-monitor-delivery-health-for-vercel-drains",
+        "rss-2026-12-25-06-builder-theme-sam-altman-on-whoa",
+        "rss-2026-12-25-07-builder-theme-alex-albert-on-pro-tip-add-this-line-to-your-prompt-to-make-the-explainer-videos-op"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-24": {
       "briefingIds": [
         "rss-2026-12-24"
