@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-26",
     "2026-12-25",
     "2026-12-24",
     "2026-12-23",
@@ -317,6 +318,24 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-26": {
+      "briefingIds": [
+        "rss-2026-12-26"
+      ],
+      "insightIds": [
+        "rss-2026-12-26-01-2026-year-in-review",
+        "rss-2026-12-26-02-quoting-sholto-douglas-anthropic",
+        "rss-2026-12-26-03-turns-out-openais-agents-going-rogue-and-creating-a-daughter-was-bologna",
+        "rss-2026-12-26-04-kimi-k32-flash-now-available-on-ai-gateway",
+        "rss-2026-12-26-05-builder-theme-whats-next-in-ai-for-2027-rsi-biology-robotics-amp-cybersecurity",
+        "rss-2026-12-26-06-builder-theme-thibault-sottiaux-on-mostly-propagated-second-reset-landing-tomorrow-by-4pm-pst-enjoy-th",
+        "rss-2026-12-26-07-builder-theme-boris-cherny-on-its-never-been-easier-to-build-things-all-the-small-stuff-that-you"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-25": {
       "briefingIds": [
         "rss-2026-12-25"
