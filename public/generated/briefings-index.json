@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-27",
     "2026-12-26",
     "2026-12-25",
     "2026-12-24",
@@ -318,6 +319,23 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-27": {
+      "briefingIds": [
+        "rss-2026-12-27"
+      ],
+      "insightIds": [
+        "rss-2026-12-27-01-dedicated-cryptanalysis-safeguards-for-gemini",
+        "rss-2026-12-27-02-endings-and-beginnings",
+        "rss-2026-12-27-03-you-cant-force-people-to-fix-things-an-interview-with-colin-percival",
+        "rss-2026-12-27-04-auto-routing-is-now-available-on-ai-gateway",
+        "rss-2026-12-27-05-builder-theme-thibault-sottiaux-on-plus-reset-got-a-bit-stuck-but-done-now-tomorrow-there-is-another-o",
+        "rss-2026-12-27-06-builder-theme-thariq-on-a-prompt-ive-been-liking-to-avoid-slop-while-implementing-this-kee"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-26": {
       "briefingIds": [
         "rss-2026-12-26"

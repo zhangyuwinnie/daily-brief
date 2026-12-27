@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-27",
+  "briefings": [
+    {
+      "id": "rss-2026-12-27",
+      "date": "2026-12-27",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-27",
+      "filePath": "2026-12-27.md",
+      "summaryTopline": "Dedicated cryptanalysis safeguards for Gemini",
+      "insightIds": [
+        "rss-2026-12-27-01-dedicated-cryptanalysis-safeguards-for-gemini",
+        "rss-2026-12-27-02-endings-and-beginnings",
+        "rss-2026-12-27-03-you-cant-force-people-to-fix-things-an-interview-with-colin-percival",
+        "rss-2026-12-27-04-auto-routing-is-now-available-on-ai-gateway",
+        "rss-2026-12-27-05-builder-theme-thibault-sottiaux-on-plus-reset-got-a-bit-stuck-but-done-now-tomorrow-there-is-another-o",
+        "rss-2026-12-27-06-builder-theme-thariq-on-a-prompt-ive-been-liking-to-avoid-slop-while-implementing-this-kee"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-27-01-dedicated-cryptanalysis-safeguards-for-gemini",
+      "briefingId": "rss-2026-12-27",
+      "date": "2026-12-27",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Google DeepMind News",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedDate": "2026-12-27",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Google DeepMind 为 Gemini 部署专用密码分析防护机制，用于检测并阻止模型在推理过程中被诱导执行密码破解或高强度密码学分析任务。",
+      "take": "模型能力边界需要通过专用分类器与策略层在推理链路中拦截，而非仅依赖通用安全对齐；开发者构建安全敏感型 Agent 时应将领域专用防护作为独立可插拔组件设计。",
+      "topics": [
+        "Agents",
+        "Security"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-27-02-endings-and-beginnings",
+      "briefingId": "rss-2026-12-27",
+      "date": "2026-12-27",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "publishedDate": "2026-12-27",
+      "title": "Endings and Beginnings",
+      "summary": "Armin Ronacher在年终复盘中系统审视了当前agentic engineering（代理式工程）的技术现状与演进缺口，指出无论Python、Rust还是JavaScript生态都将受到这一技术浪潮的冲击，并警示Open Source社区中缺席讨论的声音恰恰是引导方向最需要的经验来源。",
+      "take": "Agentic engineering正从局部工具链实验演变为跨语言生态的普遍性重构，开发者需将agent能力视为架构层的基础假设而非附加特性。社区治理与开源协作机制必须主动纳入代理工作流的冲击评估，否则技术决策将因缺乏多元经验输入而失真。",
+      "topics": [
+        "Agents",
+        "Evals",
+        "Security",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-27-03-you-cant-force-people-to-fix-things-an-interview-with-colin-percival",
+      "briefingId": "rss-2026-12-27",
+      "date": "2026-12-27",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "publishedDate": "2026-12-27",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "summary": "Simon Willison指出，编码智能体将技术债重构从需权衡的开发成本变为一句提示即可异步执行的“支线任务”，几分钟后即可审查结果，因此他对技术债的容忍度大幅下降。",
+      "take": "当重构、测试与文档联动更新的边际成本趋近于一次提示时，技术债的“短期收益换长期偿还”权衡模型失效，团队应将扫描并清理技术债作为智能体的常态低优先级并行任务纳入工作流。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-27-04-auto-routing-is-now-available-on-ai-gateway",
+      "briefingId": "rss-2026-12-27",
+      "date": "2026-12-27",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Vercel News",
+      "sourceUrl": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "publishedDate": "2026-12-26",
+      "title": "Auto Routing is now available on AI Gateway",
+      "summary": "Vercel AI Gateway 推出公开测试版 Auto Routing，其决策模型 vercel/decision 将请求按 Light/Standard/Advanced/Frontier 四个难度层级评级，再路由至基于能力与预估成本排名的最优模型，同时保留 prompt 缓存以规避 cache-miss 费用并记录每次路由决策。",
+      "take": "路由决策与推理解耦（决策模型不生成答案）是可复用的架构模式，使多模型编排自动跟随各实验室新模型更新，无需硬编码模型选择。保留暖缓存与可审计的路由日志，是构建成本可控、质量可追踪的 Agent 工作流的关键工程约束。",
+      "topics": [
+        "Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-27-05-builder-theme-thibault-sottiaux-on-plus-reset-got-a-bit-stuck-but-done-now-tomorrow-there-is-another-o",
+      "briefingId": "rss-2026-12-27",
+      "date": "2026-12-27",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thibault Sottiaux",
+      "sourceUrl": "https://x.com/thsottiaux/status/2136995950824673692",
+      "title": "Builder Theme: Thibault Sottiaux on Plus reset got a bit stuck, but done now. Tomorrow there is another o...",
+      "summary": "Thibault Sottiaux 宣布 Plus 配额重置出现短暂延迟但已完成，并预告明日 PST 下午4点前将再次重置以庆祝假期。",
+      "take": "此类重置属运营调度而非工程信号，无架构或工具链变化；仅需注意配额重置的时间窗口（PST 16:00）对依赖 Plus 配额的自动化工作流有短暂影响。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    },
+    {
+      "id": "rss-2026-12-27-06-builder-theme-thariq-on-a-prompt-ive-been-liking-to-avoid-slop-while-implementing-this-kee",
+      "briefingId": "rss-2026-12-27",
+      "date": "2026-12-27",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thariq",
+      "sourceUrl": "https://x.com/trq212/status/2136923689232855137",
+      "title": "Builder Theme: Thariq on a prompt I've been liking to avoid slop: while implementing this, kee...",
+      "summary": "开发者Thariq提出一种抑制AI生成低质内容的提示词模式：要求模型在实现过程中持续记录提示词未涵盖的设计与品味决策，并在结束时随备选方案一并输出。",
+      "take": "将隐性设计决策显性化并暴露备选方案，可把AI工作流从被动执行转为可审查的决策日志，便于开发者事后校准模型品味与上下文。",
+      "topics": [
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}
