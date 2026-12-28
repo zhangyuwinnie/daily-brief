@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-28",
     "2026-12-27",
     "2026-12-26",
     "2026-12-25",
@@ -319,6 +320,19 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-28": {
+      "briefingIds": [
+        "rss-2026-12-28"
+      ],
+      "insightIds": [
+        "rss-2026-12-28-01-builder-theme-thibault-sottiaux-on-at-4pm-pst-today-something-was-pressed-it-takes-10-15-minutes-for-t",
+        "rss-2026-12-28-02-builder-theme-amjad-masad-on-bro-created-a-virtual-h1-b-body-shop"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-27": {
       "briefingIds": [
         "rss-2026-12-27"

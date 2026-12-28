@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-28",
+  "briefings": [
+    {
+      "id": "rss-2026-12-28",
+      "date": "2026-12-28",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-28",
+      "filePath": "2026-12-28.md",
+      "summaryTopline": "Builder Theme: Thibault Sottiaux on At 4pm PST today, something was pressed. It takes 10-15 minutes for t...",
+      "insightIds": [
+        "rss-2026-12-28-01-builder-theme-thibault-sottiaux-on-at-4pm-pst-today-something-was-pressed-it-takes-10-15-minutes-for-t",
+        "rss-2026-12-28-02-builder-theme-amjad-masad-on-bro-created-a-virtual-h1-b-body-shop"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-28-01-builder-theme-thibault-sottiaux-on-at-4pm-pst-today-something-was-pressed-it-takes-10-15-minutes-for-t",
+      "briefingId": "rss-2026-12-28",
+      "date": "2026-12-28",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thibault Sottiaux",
+      "sourceUrl": "https://x.com/thsottiaux/status/2137338978378641753",
+      "title": "Builder Theme: Thibault Sottiaux on At 4pm PST today, something was pressed. It takes 10-15 minutes for t...",
+      "summary": "Thibault Sottiaux 发布了一条预告式推文，称太平洋时间下午4点触发了某项发布操作，并提示全球约需10至15分钟后才会察觉其影响。",
+      "take": "该信息仅为发布倒计时的悬念式预告，未披露任何技术架构、工具链或功能变更的具体细节，不具备可操作的工程信号，需等待正式发布内容后再评估。",
+      "topics": [
+        "Evals",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-28-02-builder-theme-amjad-masad-on-bro-created-a-virtual-h1-b-body-shop",
+      "briefingId": "rss-2026-12-28",
+      "date": "2026-12-28",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Amjad Masad",
+      "sourceUrl": "https://x.com/amasad/status/2137255081410220336",
+      "title": "Builder Theme: Amjad Masad on Bro created a virtual H1-B body shop 😭",
+      "summary": "Amjad Masad 转发一则推文，讽刺有人构建了一个“虚拟 H-1B 外包公司”——即用 AI 代理批量模拟签证劳工以替代真实人力外包的组织模式。",
+      "take": "这暗示了代理化架构的新滥用面：多智能体集群可被包装成“人头”来套取工作签证或外包配额，工程上意味着代理的身份、计费与合规审计将成为新基础设施需求。",
+      "topics": [
+        "Agents"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    }
+  ]
+}

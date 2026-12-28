@@ -2345,5 +2345,12 @@
     "status": "pending",
     "provider": "notebooklm",
     "title": "Daily Brief for 2026-12-27"
+  },
+  "2026-12-28": {
+    "id": "audio-2026-12-28",
+    "briefingDate": "2026-12-28",
+    "status": "pending",
+    "provider": "notebooklm",
+    "title": "Daily Brief for 2026-12-28"
   }
 }
