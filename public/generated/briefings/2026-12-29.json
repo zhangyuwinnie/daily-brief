@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-29",
+  "briefings": [
+    {
+      "id": "rss-2026-12-29",
+      "date": "2026-12-29",
+      "sourceType": "rss",
+      "title": "Daily Briefing: 2026-12-29",
+      "filePath": "2026-12-29.md",
+      "summaryTopline": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "insightIds": [
+        "rss-2026-12-29-01-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+        "rss-2026-12-29-02-anthropic-the-terrible-horrible-no-good-bad-company",
+        "rss-2026-12-29-03-builder-theme-thibault-sottiaux-on-we-thought-about-shipping-some-spyware-but-instead-were-going-to-st",
+        "rss-2026-12-29-04-builder-theme-thariq-on-i-have-been-really-enjoying-calling-my-dot-walking-around-the-city"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "id": "rss-2026-12-29-01-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "briefingId": "rss-2026-12-29",
+      "date": "2026-12-29",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "publishedDate": "2026-12-29",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "bcrypt 创建者 Niels Provos 在访谈中讨论密码哈希、蜜罐系统、AI Agent 应用及系统性失效场景的预演，内容源自 Hacker News 评论讨论，缺乏具体技术机制细节。",
+      "take": "原始内容仅有评论区且无实质工程信息，无法提取可操作的架构或 Agent 能力信号；建议追踪完整访谈原文以获取关于蜜罐设计与 Agent 安全边界的实际洞见。",
+      "topics": [
+        "Agents",
+        "Security"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-29-02-anthropic-the-terrible-horrible-no-good-bad-company",
+      "briefingId": "rss-2026-12-29",
+      "date": "2026-12-29",
+      "sourceType": "rss",
+      "sourceLabel": "RSS Briefing",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://osano.ai/words/anthropic-is-evil",
+      "publishedDate": "2026-12-28",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "summary": "该帖是 Hacker News 上一篇批评 Anthropic 的评论性文章，内容片段仅有评论入口，不含任何可提取的工程技术信息。",
+      "take": "源材料无任何技术信号，建议从每日简报中过滤此条。",
+      "topics": [],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-29-03-builder-theme-thibault-sottiaux-on-we-thought-about-shipping-some-spyware-but-instead-were-going-to-st",
+      "briefingId": "rss-2026-12-29",
+      "date": "2026-12-29",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thibault Sottiaux",
+      "sourceUrl": "https://x.com/thsottiaux/status/2137685978311720999",
+      "title": "Builder Theme: Thibault Sottiaux on We thought about shipping some spyware, but instead we're going to st...",
+      "summary": "Thibault Sottiaux（Codex 团队）确认计划于太平洋时间下午4点发布一次重置（reset），并指出团队曾考虑过其他方案但最终放弃，转而按原定脚本执行。",
+      "take": "这是一条关于产品发布节奏与开发者工具可用性重置的零散信息，缺乏具体技术机制或架构细节，对构建者无实质工程信号；仅表明相关团队在按既定计划推进发布流程。",
+      "topics": [
+        "Coding Agents",
+        "Tooling"
+      ],
+      "entities": [],
+      "isTopSignal": true
+    },
+    {
+      "id": "rss-2026-12-29-04-builder-theme-thariq-on-i-have-been-really-enjoying-calling-my-dot-walking-around-the-city",
+      "briefingId": "rss-2026-12-29",
+      "date": "2026-12-29",
+      "sourceType": "rss",
+      "sourceLabel": "Follow Builders",
+      "sourceName": "Thariq",
+      "sourceUrl": "https://x.com/trq212/status/2137611137617400167",
+      "title": "Builder Theme: Thariq on I have been really enjoying calling my Dot, walking around the city,...",
+      "summary": "Thariq描述了一种将AI设备（Dot）作为随身语音入口的使用模式：在城市中行走时通过语音讨论想法，结束后由设备自动派生工作任务或写入笔记。",
+      "take": "语音从交互界面升级为采集入口，关键变更是把对话、笔记、任务派发串成一条自动链路。Builder应关注这种'对话→结构化产出'的端到端编排，而非语音识别本身。",
+      "topics": [],
+      "entities": [],
+      "isTopSignal": false
+    }
+  ]
+}

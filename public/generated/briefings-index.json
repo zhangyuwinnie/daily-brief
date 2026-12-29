@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-29",
     "2026-12-28",
     "2026-12-27",
     "2026-12-26",
@@ -320,6 +321,21 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-29": {
+      "briefingIds": [
+        "rss-2026-12-29"
+      ],
+      "insightIds": [
+        "rss-2026-12-29-01-niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+        "rss-2026-12-29-02-anthropic-the-terrible-horrible-no-good-bad-company",
+        "rss-2026-12-29-03-builder-theme-thibault-sottiaux-on-we-thought-about-shipping-some-spyware-but-instead-were-going-to-st",
+        "rss-2026-12-29-04-builder-theme-thariq-on-i-have-been-really-enjoying-calling-my-dot-walking-around-the-city"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-28": {
       "briefingIds": [
         "rss-2026-12-28"
