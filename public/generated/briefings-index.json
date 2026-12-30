@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
@@ -321,6 +322,22 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-30": {
+      "briefingIds": [
+        "rss-2026-12-30"
+      ],
+      "insightIds": [
+        "rss-2026-12-30-01-quoting-helen-toner",
+        "rss-2026-12-30-02-jarvis",
+        "rss-2026-12-30-03-coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+        "rss-2026-12-30-04-builder-theme-thibault-sottiaux-on-morning-what-should-we-improve-first-thing-next-year-anything-that",
+        "rss-2026-12-30-05-builder-theme-amjad-masad-on-if-a-riemann-hypothesis-is-solved-and-no-one-is-around-to-understand"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-29": {
       "briefingIds": [
         "rss-2026-12-29"
