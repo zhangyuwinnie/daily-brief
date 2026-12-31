@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2026-12-31",
     "2026-12-30",
     "2026-12-29",
     "2026-12-28",
@@ -322,6 +323,25 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2026-12-31": {
+      "briefingIds": [
+        "rss-2026-12-31"
+      ],
+      "insightIds": [
+        "rss-2026-12-31-01-quoting-amos-wenger",
+        "rss-2026-12-31-02-datasette-video-advent-calendar-retrospective",
+        "rss-2026-12-31-03-openai-lost-more-money-in-3-months-than-anthropic-has-in-its-history",
+        "rss-2026-12-31-04-agentic-resource-discovery-10-and-banyan-connecting-agents-to-the-worlds-open-data",
+        "rss-2026-12-31-05-vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+        "rss-2026-12-31-06-the-state-of-llms-2026-what-changed-what-worked-and-whats-next",
+        "rss-2026-12-31-07-builder-theme-thibault-sottiaux-on-i-want-to-say-that-were-sorry-the-amount-of-stuff-we-shipped-in-dec",
+        "rss-2026-12-31-08-builder-theme-amjad-masad-on-it-shouldnt-be-any-surprise-that-many-working-on-ai-are-expressly-mi"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-30": {
       "briefingIds": [
         "rss-2026-12-30"

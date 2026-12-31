@@ -61686,5 +61686,175 @@
         "isTopSignal": false
       }
     ]
+  },
+  "2026-12-31": {
+    "date": "2026-12-31",
+    "briefings": [
+      {
+        "id": "rss-2026-12-31",
+        "date": "2026-12-31",
+        "sourceType": "rss",
+        "title": "Daily Briefing: 2026-12-31",
+        "filePath": "2026-12-31.md",
+        "summaryTopline": "Quoting Amos Wenger",
+        "insightIds": [
+          "rss-2026-12-31-01-quoting-amos-wenger",
+          "rss-2026-12-31-02-datasette-video-advent-calendar-retrospective",
+          "rss-2026-12-31-03-openai-lost-more-money-in-3-months-than-anthropic-has-in-its-history",
+          "rss-2026-12-31-04-agentic-resource-discovery-10-and-banyan-connecting-agents-to-the-worlds-open-data",
+          "rss-2026-12-31-05-vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+          "rss-2026-12-31-06-the-state-of-llms-2026-what-changed-what-worked-and-whats-next",
+          "rss-2026-12-31-07-builder-theme-thibault-sottiaux-on-i-want-to-say-that-were-sorry-the-amount-of-stuff-we-shipped-in-dec",
+          "rss-2026-12-31-08-builder-theme-amjad-masad-on-it-shouldnt-be-any-surprise-that-many-working-on-ai-are-expressly-mi"
+        ]
+      }
+    ],
+    "insights": [
+      {
+        "id": "rss-2026-12-31-01-quoting-amos-wenger",
+        "briefingId": "rss-2026-12-31",
+        "date": "2026-12-31",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+        "publishedDate": "2026-12-30",
+        "title": "Quoting Amos Wenger",
+        "summary": "Amos Wenger 表示自己已不再将手写代码视为目标，而是把 LLM 辅助编程当作提升个人能动性的手段，将软件工程师的角色从“手艺人”转向“发明者”。",
+        "take": "核心信号是开发者身份认同的转变：手写代码正从目的降级为手段，工程师的重心从语法与实现细节转移到问题定义与系统发明。对工具链而言，这意味着 AI 编码辅助应当被设计为扩展个人能动性的放大器，而非仅仅加速打字。",
+        "topics": [
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-31-02-datasette-video-advent-calendar-retrospective",
+        "briefingId": "rss-2026-12-31",
+        "date": "2026-12-31",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Simon Willison's Weblog",
+        "sourceUrl": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+        "publishedDate": "2026-12-29",
+        "title": "Datasette video advent calendar retrospective",
+        "summary": "Simon Willison 回顾了其 12 月 1 日至 25 日发布的 Datasette 工具生态 2026 年功能视频日历项目，其中 22 条视频由他本人录制、3 条由 Alex Garcia 贡献，并涉及用编码智能体剪辑视频、构建带注释文字稿及恢复崩溃的 Descript 会话等工程实践。",
+        "take": "编码智能体已能承担视频剪辑等非典型内容生产任务，并可复用于转录增强与故障恢复，表明 Agent 的能力边界正从代码生成扩展到端到端媒体工作流。对开发者而言，应把 Agent 视为可编排的多步骤工具链执行器，而非单纯的代码补全工具。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-31-03-openai-lost-more-money-in-3-months-than-anthropic-has-in-its-history",
+        "briefingId": "rss-2026-12-31",
+        "date": "2026-12-31",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Hacker News",
+        "sourceUrl": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+        "publishedDate": "2026-12-30",
+        "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+        "summary": "Hacker News 讨论指出 OpenAI 单季亏损规模已超过 Anthropic 历史累计亏损总额，但 OpenAI 仍推进 IPO 计划。",
+        "take": "该信号反映前沿模型厂商的资本开支与算力投入已脱离收入曲线，形成“亏损换规模”的军备竞赛格局；对 builder 而言，需关注这种融资结构对 API 定价、模型可持续性和供应商锁定风险的长期影响。",
+        "topics": [],
+        "entities": [],
+        "isTopSignal": true
+      },
+      {
+        "id": "rss-2026-12-31-04-agentic-resource-discovery-10-and-banyan-connecting-agents-to-the-worlds-open-data",
+        "briefingId": "rss-2026-12-31",
+        "date": "2026-12-31",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Hugging Face - Blog",
+        "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+        "publishedDate": "2026-12-30",
+        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "summary": "Hugging Face 发布 Agentic Resource Discovery 1.0 规范与 Banyan 工具，通过统一的机器可读元数据协议，让智能体能够自动发现并接入全球开放数据资源。",
+        "take": "该协议将资源发现从人工配置转为智能体可自主解析的标准化接口，降低多源数据接入的工程成本。对构建者而言，重点是遵循 ARD 规范发布资源描述，使智能体在运行时动态定位数据源，而非硬编码 API 集成。",
+        "topics": [
+          "Agents",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-31-05-vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+        "briefingId": "rss-2026-12-31",
+        "date": "2026-12-31",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Vercel News",
+        "sourceUrl": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+        "publishedDate": "2026-12-30",
+        "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+        "summary": "美国NSA等机构发布后量子密码迁移指南，要求立即弃用DSA及旧版Diffie-Hellman并逐步淘汰P-256与Ed25519，Vercel已默认在TLS 1.3与托管Node.js/Python运行时启用X25519MLKEM768混合密钥交换、将托管证书切换为ECDSA P-384并计划将OIDC令牌从RS256迁移至ML-DSA。",
+        "take": "后量子迁移已从理论研究进入工程落地阶段，混合密钥交换（经典+ML-KEM）成为当前默认过渡方案，而证书与签名算法（ECDSA、ML-DSA）的替换是下一阶段关键路径。构建AI Agent与自动化工作流的团队应审计自身TLS配置、运行时默认加密套件及令牌签名算法，并将PQC兼容性纳入依赖与基础设施的升级排期。",
+        "topics": [
+          "Agents",
+          "Tooling",
+          "Learning Resource"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-31-06-the-state-of-llms-2026-what-changed-what-worked-and-whats-next",
+        "briefingId": "rss-2026-12-31",
+        "date": "2026-12-31",
+        "sourceType": "rss",
+        "sourceLabel": "RSS Briefing",
+        "sourceName": "Ahead of AI",
+        "sourceUrl": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+        "publishedDate": "2026-12-31",
+        "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+        "summary": "Sebastian Raschka 发布《The State of LLMs 2026》技术回顾，梳理2026年LLM领域的关键技术进展与工程实践，并对2027年趋势作出预测。",
+        "take": "该文提供了对2026年LLM技术演进的系统性技术复盘，可作为校准2027年技术路线图与架构选型的参考基准；建议重点关注其中关于架构范式变化与训练/推理工程实践的部分，而非预测本身。",
+        "topics": [
+          "Evals"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-31-07-builder-theme-thibault-sottiaux-on-i-want-to-say-that-were-sorry-the-amount-of-stuff-we-shipped-in-dec",
+        "briefingId": "rss-2026-12-31",
+        "date": "2026-12-31",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Thibault Sottiaux",
+        "sourceUrl": "https://x.com/thsottiaux/status/2138488687654748540",
+        "title": "Builder Theme: Thibault Sottiaux on I want to say that we’re sorry. The amount of stuff we shipped in Dec...",
+        "summary": "OpenAI产品负责人Thibault Sottiaux承认团队在数周内密集发布GPT-6.3 Astra、原生音视频理解、Codex持久模式、Skydive、GPT-Live-1.2与GPT-Ada，并人为手动干预速率限制，暴露出限流策略完全由人工决策而非自动化系统控制。",
+        "take": "模型与功能发布节奏若超出限流与配额系统的自动化承载能力，人工临时干预会成为开发者体验的不可控变量；构建者需为上游配额抖动设计降级与重试韧性，不能假定速率限制稳定。产品方则应把限流决策从人工日志审查转为可观测的自动化策略。",
+        "topics": [
+          "Coding Agents"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      },
+      {
+        "id": "rss-2026-12-31-08-builder-theme-amjad-masad-on-it-shouldnt-be-any-surprise-that-many-working-on-ai-are-expressly-mi",
+        "briefingId": "rss-2026-12-31",
+        "date": "2026-12-31",
+        "sourceType": "rss",
+        "sourceLabel": "Follow Builders",
+        "sourceName": "Amjad Masad",
+        "sourceUrl": "https://x.com/amasad/status/2138187559565971732",
+        "title": "Builder Theme: Amjad Masad on It shouldn’t be any surprise that many working on AI are expressly mi...",
+        "summary": "Amjad Masad公开批评部分AI从业者持有厌世倾向并主张摧毁现有秩序，同时为黄仁勋辩护，称其是少数相信AI应作为人类可控、人人可及的工具且AI安全是可解决技术问题的领导者。",
+        "take": "该言论反映了AIBuilder社区中关于AI可控性与可及性的路线分歧：将AI安全视为可工程化解决的技术问题而非政治议题，并强调工具属性与人类控制权的优先级。对开发者而言，这意味着在模型能力开发之外，可控性接口与普惠部署正在成为核心架构考量。",
+        "topics": [
+          "Security",
+          "Tooling"
+        ],
+        "entities": [],
+        "isTopSignal": false
+      }
+    ]
   }
 }
