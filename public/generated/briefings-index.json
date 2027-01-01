@@ -1,5 +1,6 @@
 {
   "availableDates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
@@ -323,6 +324,21 @@
     "2026-02-08"
   ],
   "byDate": {
+    "2027-01-01": {
+      "briefingIds": [
+        "rss-2027-01-01"
+      ],
+      "insightIds": [
+        "rss-2027-01-01-01-unkernel",
+        "rss-2027-01-01-02-grok-5-and-river-1-base",
+        "rss-2027-01-01-03-builder-theme-thibault-sottiaux-on-happy-new-year-to-everyone-in-europe-and-asia-and-soon-to-the-rest-o",
+        "rss-2027-01-01-04-builder-theme-amjad-masad-on-watching-a-60-minutes-segment-on-byd-with-my-6-year-old-he-got-so-pi"
+      ],
+      "hasAudio": false,
+      "sourceTypes": [
+        "rss"
+      ]
+    },
     "2026-12-31": {
       "briefingIds": [
         "rss-2026-12-31"
